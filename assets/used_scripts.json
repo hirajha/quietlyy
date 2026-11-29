@@ -1,16 +1,5 @@
 [
   {
-    "topic": "The People Who Disappear When It's Hard",
-    "style": "lesson",
-    "script": "The shared jokes fade when the weight gets heavy.\nWe learn this slowly.\nPiece by piece.\nYou look around for familiar faces.\nThe ones who promised to stay.\nTheir absence hits you first.\nNot their words.\nJust the quiet space they left.\nSome bonds simply cannot handle the truth of trouble.",
-    "hash": "afec9f2e3f7f47b8ae6a74b2d3116622",
-    "metaphors": [],
-    "themes": [
-      "silence",
-      "loneliness"
-    ]
-  },
-  {
     "topic": "The Person Behind My Smile",
     "style": "emotional",
     "script": "How do you tell someone\nabout the weight\nthat lives behind your teeth,\nnot sadness,\njust the quiet hum\nof a radio tuned to static,\nSome days it\u2019s louder,\nothers it fades\nbut the dial never moves,\nThe smile isn\u2019t a lie,\njust the volume turned down,\nso the world can hear\nthe song I pretend to sing.",
@@ -828,5 +817,19 @@
     "hash": "20aa6e1b41bac28b41d3788ee28821fb",
     "metaphors": [],
     "themes": []
+  },
+  {
+    "topic": "What I Never Said Out Loud",
+    "style": "poetic",
+    "script": "The clock hands never asked for my secrets.\nI fed them anyway,\ntiny crumbs of truth\nswallowed by the gears.\nSome nights,\nthe ticking grows teeth,\nchews through the dark\nlike a moth through wool.\nI let it.\nThe holes are where the light gets in,\nbut the light doesn\u2019t know my name.",
+    "hash": "1f8df38c0aa0cfc32af064fe33598e3b",
+    "metaphors": [
+      "dark",
+      "wall",
+      "light"
+    ],
+    "themes": [
+      "growth"
+    ]
   }
 ]
