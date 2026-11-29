@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-22T10:43:53.167775+00:00",
-  "total": 786,
+  "generated_at": "2026-11-29T11:28:36.131872+00:00",
+  "total": 787,
   "scripts": [
     {
       "id": 66,
@@ -11702,6 +11702,16 @@
       "quality_score": 7,
       "generated_at": "2026-11-15T10:19:51.028947+00:00",
       "fingerprint": "c6f471a768c24c09"
+    },
+    {
+      "id": 786,
+      "style": "emotional",
+      "topic": "The Quiet Power Of Letting Go",
+      "script": "You no longer touch the thermostat at night.\nNot from bitterness,\nbut a soft release.\nThe air feels different.\nnot cold, nor warm,\njust unadjusted.\nAnd for the first time,\nyou don't mind.\nIt simply is.\nThis space,\nnow wholly yours.",
+      "visual_keywords": [],
+      "quality_score": 7,
+      "generated_at": "2026-11-29T11:27:10.810262+00:00",
+      "fingerprint": "08a08167743e1488"
     }
   ]
 }
