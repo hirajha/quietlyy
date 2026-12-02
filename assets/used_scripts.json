@@ -1,22 +1,5 @@
 [
   {
-    "topic": "You Are My Calm",
-    "style": "emotional",
-    "script": "There's a stillness that hums,\nlike a fridge in an empty kitchen.\nYou are the steady buzz,\nthe one I lean against\nwhen the world spins too loud.\nI don't need you to fix it,\njust stand there,\nquiet as a held breath,\nand let the noise\npass through me like wind.\nYou are my calm,\nnot the absence of storm,\nbut the hand I reach for in the dark.",
-    "hash": "304fb0f55bd7b62751f300929725085d",
-    "metaphors": [
-      "noise",
-      "dark",
-      "wind",
-      "storm",
-      "tea",
-      "kitchen"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "Why Peace Is Not the Absence of Storm",
     "style": "emotional",
     "script": "The porch swing still creaks at midnight.\nNot from wind,\njust the weight of what we carried.\nSome storms don\u2019t roar,\nthey settle in the joints of old wood,\nwarping the grain,\nbut never breaking it.\nThe quiet after isn\u2019t peace,\njust the shape of us,\nholding what we survived.\nYou\u2019ll recognize it,\nwhen the ache feels like home.",
@@ -839,6 +822,21 @@
     "themes": [
       "self_worth",
       "growth"
+    ]
+  },
+  {
+    "topic": "The People Who Disappear When It's Hard",
+    "style": "lesson",
+    "script": "You are not lonely. Not really.\nYou are just surrounded by people who vanish at the first sign of friction.\nThey love you on your clean days.\nThey are ghosts when your hands are shaking.\nWe collect people who only want the highlight reel.\nThen we wonder why nobody stays for the documentary.\nConvenience is not loyalty.\nPresence when it costs nothing is not devotion.\nYou stop calling because you know who answers.\nAnd who stays silent when the weather turns.\nSome people only reach for you with dry hands.\nReal people stay when the rain gets inside.",
+    "hash": "15ce6fc9354f80daa729f7a629f97394",
+    "metaphors": [
+      "rain",
+      "light"
+    ],
+    "themes": [
+      "love",
+      "loneliness",
+      "silence"
     ]
   }
 ]
