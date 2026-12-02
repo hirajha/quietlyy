@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When You Found Me",
-    "style": "wisdom",
-    "script": "the desert wind whispered\nwhen you found me\ni was not lost\njust waiting\nfor the shape of your shadow to stretch across mine.\n\nyears of dust had settled\nyet my edges stayed sharp\nlike stones the river forgot to smooth.\n\nyou didn\u2019t carry a lantern\nor call my name\nyou simply walked\nuntil the space between us\nbecame a place.",
-    "hash": "54066e280c6cd047669c5874512194c9",
-    "metaphors": [
-      "shadow",
-      "wind"
-    ],
-    "themes": [
-      "grief_loss",
-      "growth"
-    ]
-  },
-  {
     "topic": "The Beauty of an Unfinished Life",
     "style": "nostalgic",
     "script": "The way the morning light\nlingers\non your unmade bed\nlike it knows\nsomething you don\u2019t.\nYou leave the door ajar\nnot for the breeze\nbut for the stories\nthat haven\u2019t arrived yet.\nTHE SUNSET STILL WAITS\nfor your shadow to stretch\njust a little longer.\nyou let it.",
@@ -843,6 +829,18 @@
     "themes": [
       "self_worth",
       "silence"
+    ]
+  },
+  {
+    "topic": "Why You Stopped Waiting For An Apology",
+    "style": "lesson",
+    "script": "Some apologies never arrive.\nWaiting for them is a waste of your breathing.\nThey are busy protecting their own reflection.\nYou are busy carrying the damage they left.\nAn unsaid sorry does not mean you were wrong.\nIt just means they ran out of character.\nClosure is something you build for yourself.\nStop holding the door for someone who locked it from the inside.",
+    "hash": "bea3967a09c2d8221900a802d0fa45d7",
+    "metaphors": [
+      "door"
+    ],
+    "themes": [
+      "loneliness"
     ]
   }
 ]
