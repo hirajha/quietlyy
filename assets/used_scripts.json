@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Why Peace Is Not the Absence of Storm",
-    "style": "emotional",
-    "script": "The porch swing still creaks at midnight.\nNot from wind,\njust the weight of what we carried.\nSome storms don\u2019t roar,\nthey settle in the joints of old wood,\nwarping the grain,\nbut never breaking it.\nThe quiet after isn\u2019t peace,\njust the shape of us,\nholding what we survived.\nYou\u2019ll recognize it,\nwhen the ache feels like home.",
-    "hash": "4d985a1afa36592863c9419b2dd0e65d",
-    "metaphors": [
-      "porch",
-      "storm",
-      "wind",
-      "rain"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "The Smile That Hides Everything",
     "style": "love",
     "script": "It\u2019s not a smile. It\u2019s a pocket.\nYou tuck the whole sky inside it,\nfolding edges neatly.\nNo one sees the storm you carry,\njust the quiet gold of your teeth.\nBut sometimes,\nthe stitches unravel,\nand the stars spill out like loose change.\nI pick them up,\npress them back into your palm.\nKeep the night safe for me.\nsend this to them.",
@@ -837,6 +822,19 @@
       "love",
       "loneliness",
       "silence"
+    ]
+  },
+  {
+    "topic": "The Love That Was Only Convenient",
+    "style": "lesson",
+    "script": "You aren't broken. Not quite.\nConvenience is a counterfeit for care.\nWe mistake availability for affection.\nThey only wanted you when the room was empty.\nAn emergency contact who vanishes by noon.\nYou stayed because the math was easy.\nBeing near someone shouldn't feel like exile.\nProximity is not devotion.\nYou didn't lose a partner.\nYou lost an audience of one.\nPeople keep you around to pass the hours.\nConvenience is just loneliness with better company.",
+    "hash": "13b8039e8bce98755fdff426f2072bb2",
+    "metaphors": [
+      "contact"
+    ],
+    "themes": [
+      "grief_loss",
+      "heartbreak"
     ]
   }
 ]
