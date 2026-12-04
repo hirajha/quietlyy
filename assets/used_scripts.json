@@ -1,13 +1,5 @@
 [
   {
-    "topic": "Being Tired in Ways Sleep Cannot Fix",
-    "style": "love",
-    "script": "You\u2019re peeling an orange at midnight.\nThe rind spirals down like a tired question.\nNo one answers.\nSlowly the segments split,\ntoo bright,\ntoo much effort.\nYou press one to your tongue,\nbut the sweetness\ncan\u2019t dissolve the weight\nin your shoulders.\nThe juice drips.\nSend this to them.",
-    "hash": "20aa6e1b41bac28b41d3788ee28821fb",
-    "metaphors": [],
-    "themes": []
-  },
-  {
     "topic": "What I Never Said Out Loud",
     "style": "poetic",
     "script": "The clock hands never asked for my secrets.\nI fed them anyway,\ntiny crumbs of truth\nswallowed by the gears.\nSome nights,\nthe ticking grows teeth,\nchews through the dark\nlike a moth through wool.\nI let it.\nThe holes are where the light gets in,\nbut the light doesn\u2019t know my name.",
@@ -826,6 +818,17 @@
     "themes": [
       "growth",
       "silence"
+    ]
+  },
+  {
+    "topic": "Learning to Belong to Yourself",
+    "style": "wisdom",
+    "script": "Marcus Aurelius wrote\nyou possess the power\nto retreat within yourself.\nthere is no quiet place\nmore untroubled.\nwe spend years packing suitcases\nfor places we never reach.\nwaiting for permission\nto unpack.\nforgetting the key\nwas always in your palm.\nyou are both the traveler\nand the destination.",
+    "hash": "eb986daf2be25c80536736ddb5c6c35d",
+    "metaphors": [],
+    "themes": [
+      "silence",
+      "grief_loss"
     ]
   }
 ]
