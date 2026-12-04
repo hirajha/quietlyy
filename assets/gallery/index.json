@@ -3218,8 +3218,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1791957096,
-    "uses": 1,
-    "last_used": 1791982162
+    "uses": 2,
+    "last_used": 1796348810
   },
   {
     "file": "44b7c191_0.png",
@@ -4486,13 +4486,17 @@
     "topic": "What Loneliness Actually Teaches You",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1796313625
+    "timestamp": 1796313625,
+    "uses": 1,
+    "last_used": 1796348810
   },
   {
     "file": "ee2d64a9_1.png",
     "topic": "What Loneliness Actually Teaches You",
     "panel": 1,
     "source": "fresh",
-    "timestamp": 1796313632
+    "timestamp": 1796313632,
+    "uses": 1,
+    "last_used": 1796348810
   }
 ]
