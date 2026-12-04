@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Learning to Trust the Journey"
+    "detail": "What Healing Actually Looks Like"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "ok",
-    "detail": "18420212974095144"
+    "result": "fail",
+    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18112499636305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/MF9RdKGt6Lk"
+    "detail": "https://www.youtube.com/shorts/vssDPh98yuI"
   }
 }
