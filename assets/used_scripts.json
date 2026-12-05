@@ -1,19 +1,5 @@
 [
   {
-    "topic": "What I Never Said Out Loud",
-    "style": "poetic",
-    "script": "The clock hands never asked for my secrets.\nI fed them anyway,\ntiny crumbs of truth\nswallowed by the gears.\nSome nights,\nthe ticking grows teeth,\nchews through the dark\nlike a moth through wool.\nI let it.\nThe holes are where the light gets in,\nbut the light doesn\u2019t know my name.",
-    "hash": "1f8df38c0aa0cfc32af064fe33598e3b",
-    "metaphors": [
-      "dark",
-      "wall",
-      "light"
-    ],
-    "themes": [
-      "growth"
-    ]
-  },
-  {
     "topic": "Loving Without Losing Yourself",
     "style": "nostalgic",
     "script": "You held the door,\nI\nlet the wind\ncarry my name out first.\nIt didn\u2019t mind,\njust curled around your ankles\nlike a cat who chose you,\nbut still sleeps on my side.\nSOMEHOW\nwe built a life\nwithout moving the furniture,\nand when the light slants just so,\nI forget\nwhich shadow is yours.",
@@ -829,6 +815,17 @@
     "themes": [
       "silence",
       "grief_loss"
+    ]
+  },
+  {
+    "topic": "What Rock Bottom Taught You",
+    "style": "lesson",
+    "script": "Rock bottom has no floor.\nJust when you think you have hit the absolute floor, the wood gives way.\nAnd that is the exact moment everything changes.\nYou stop waiting for someone to save you.\nYou stop bargaining with bad habits.\nYou realize nobody is coming down here to pull you up.\nYou have to climb out using your bare hands.\nEvery excuse you ever made turns to dust.\nYou finally meet the person you actually are.\nNot the version you pretended to be.\nNot the version you hoped to become.\nSurvival strips away every lie you ever told yourself.\nAnd what is left behind is unbreakable.",
+    "hash": "f590cbdd5bd58bc121705a8532d8d4d1",
+    "metaphors": [],
+    "themes": [
+      "grief_loss",
+      "loneliness"
     ]
   }
 ]
