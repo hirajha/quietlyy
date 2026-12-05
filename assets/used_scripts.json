@@ -1,21 +1,5 @@
 [
   {
-    "topic": "The Moment You Stopped Hoping",
-    "style": "emotional",
-    "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
-    "hash": "65b8e0c9d2250d4aa60aa51ff4bb2d23",
-    "metaphors": [
-      "star",
-      "ring",
-      "phone",
-      "ceiling",
-      "door"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "Falling For Someone Who Does Not Know",
     "style": "emotional",
     "script": "The porch light stays on all night.\njust for you,\nthough you\u2019ll never walk up the steps.\nI trace your name\nin the condensation on my window,\nbut the glass forgets by morning.\nSome nights,\nI swear I hear your laugh\nin the static between radio stations.\nThe universe keeps sending signals,\nand I keep pretending not to notice.\nThis is how ghosts are made.\nquietly.",
@@ -821,6 +805,20 @@
     "metaphors": [],
     "themes": [
       "moving_on"
+    ]
+  },
+  {
+    "topic": "When Being Nice Made You A Target",
+    "style": "lesson",
+    "script": "You're not too nice. You're just terrified of being the villain.\n\nThere was a time when swallowing your anger felt like keeping the peace.\n\nWe mistake endurance for virtue.\n\nYou keep the door open for the people who broke the lock.\n\nKindness without a spine is just an invitation to be used.\n\nThey didn't cross your boundary.\n\nYou paved right over it.\n\nWhen you never say no, your yes loses all its weight.\n\nStop mistaking your fear of conflict for high character.",
+    "hash": "68843cb0ab97ab0b42bbd29c6c438610",
+    "metaphors": [
+      "wall",
+      "door"
+    ],
+    "themes": [
+      "heartbreak",
+      "being_used"
     ]
   }
 ]
