@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Loving Without Losing Yourself",
-    "style": "nostalgic",
-    "script": "You held the door,\nI\nlet the wind\ncarry my name out first.\nIt didn\u2019t mind,\njust curled around your ankles\nlike a cat who chose you,\nbut still sleeps on my side.\nSOMEHOW\nwe built a life\nwithout moving the furniture,\nand when the light slants just so,\nI forget\nwhich shadow is yours.",
-    "hash": "628a74a6f081822e5982b8a41df360d6",
-    "metaphors": [
-      "shadow",
-      "wind",
-      "door",
-      "light"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "The Moment You Stopped Hoping",
     "style": "emotional",
     "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
@@ -826,6 +811,16 @@
     "themes": [
       "grief_loss",
       "loneliness"
+    ]
+  },
+  {
+    "topic": "When You Stop Chasing People",
+    "style": "lesson",
+    "script": "Exhaustion is just affection running out of fuel.\n\nYou cannot audit someone else's effort for them.\n\nEventually, you get tired of inventing reasons for their absence.\n\nWe mistake persistence for loyalty when it is only begging.\n\nStopping the pursuit feels like dropping a heavy stone.\n\nYour hands will sting from letting go.\n\nThen you realize the weight was never yours to carry.\n\nSome people only stay as long as you chase them.",
+    "hash": "9a27720e3f8afbe747baf76f7aba4f0c",
+    "metaphors": [],
+    "themes": [
+      "moving_on"
     ]
   }
 ]
