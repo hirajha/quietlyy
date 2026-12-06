@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "When Being Nice Made You A Target"
+    "detail": "The People Who Leave When You Need Them Most"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18112636382305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18132251416629050"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/NzyM65rxcZY"
+    "detail": "https://www.youtube.com/shorts/GgLfmDk2znE"
   }
 }
