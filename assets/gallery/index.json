@@ -1,23 +1,5 @@
 [
   {
-    "file": "fdc6b939_1.png",
-    "topic": "The Strength In Walking Away",
-    "panel": 1,
-    "source": "fresh",
-    "timestamp": 1786464274,
-    "uses": 2,
-    "last_used": 1791659243
-  },
-  {
-    "file": "196574b3_0.png",
-    "topic": "When Someone Chooses You Every Day",
-    "panel": 0,
-    "source": "fresh",
-    "timestamp": 1786483896,
-    "uses": 2,
-    "last_used": 1791659243
-  },
-  {
     "file": "4b658c8c_1.png",
     "topic": "When Someone Chooses You Every Day",
     "panel": 1,
@@ -3407,8 +3389,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1792625661,
-    "uses": 1,
-    "last_used": 1792648078
+    "uses": 2,
+    "last_used": 1796675993
   },
   {
     "file": "5ed39db6_0.png",
@@ -3416,8 +3398,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1792648087,
-    "uses": 1,
-    "last_used": 1792673702
+    "uses": 2,
+    "last_used": 1796675993
   },
   {
     "file": "eaa76f7a_0.png",
@@ -4495,6 +4477,22 @@
     "topic": "When Grief Becomes a Teacher",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1796635696
+    "timestamp": 1796635696,
+    "uses": 1,
+    "last_used": 1796675993
+  },
+  {
+    "file": "c6122d05_0.png",
+    "topic": "How to Carry Loss Without Being Crushed",
+    "panel": 0,
+    "source": "fresh",
+    "timestamp": 1796675995
+  },
+  {
+    "file": "e81541cd_1.png",
+    "topic": "How to Carry Loss Without Being Crushed",
+    "panel": 1,
+    "source": "fresh",
+    "timestamp": 1796675999
   }
 ]
