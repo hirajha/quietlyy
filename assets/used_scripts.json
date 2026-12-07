@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Silent Suffering Nobody Sees",
-    "style": "emotional",
-    "script": "4:17 a.m. The fridge hums alone.\nIt\u2019s not hunger,\njust the sound of something breathing.\nThe bruises on your ribs\nare pressed into the mattress,\nnot from fists,\nfrom carrying what you can\u2019t name.\nSome nights,\nthe weight doesn\u2019t even wake you.\nIt just sits,\na guest who never leaves,\nand you learn to sleep through the ache.\nThe house won\u2019t tell.",
-    "hash": "1e7beeb950401054760699c316db93c0",
-    "metaphors": [],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "Friends Who Only Call When They Need You",
     "style": "emotional",
     "script": "Friday night. The fridge hums low.\nYour name lights up the screen,\nnot with hello,\njust a question mark,\nsoft as a door left ajar.\nThe hands that once passed you a drink\nnow only pass you the weight,\nthe same old script,\nthe same old need.\nI answer,\nnot out of kindness,\nbut the ghost of a habit.\nLet them go.",
@@ -818,5 +808,18 @@
     "themes": [
       "silence"
     ]
+  },
+  {
+    "topic": "When Grief Becomes a Teacher",
+    "style": "wisdom",
+    "script": "Kahlil Gibran wrote\nthat the oak tree\nmust break the earth\nbefore it can stand tall.\nyou spent months\nwatering a grave\nwondering why nothing bloomed.\nthen you realized\nthe soil had to turn\nto teach you\nhow deep your roots\nalready go.",
+    "hash": "b49423d81ca025617dfe87f272868b5a",
+    "metaphors": [
+      "ring",
+      "roots",
+      "tree",
+      "tea"
+    ],
+    "themes": []
   }
 ]
