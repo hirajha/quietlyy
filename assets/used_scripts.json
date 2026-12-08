@@ -1,16 +1,5 @@
 [
   {
-    "topic": "The Power of Small Moments",
-    "style": "nostalgic",
-    "script": "The way you laughed\nbefore you knew\nI was listening\nstuck in my ribs\nlike a loose button\nI never sewed back.\nYOU KEPT IT\nin a drawer with ticket stubs\nand that one sock\nno one ever claimed.\nNow it rattles\nwhen the wind blows just right\nthrough the screen door.",
-    "hash": "fad71d57e80f79313745ebe29e3c5d59",
-    "metaphors": [
-      "door",
-      "wind"
-    ],
-    "themes": []
-  },
-  {
     "topic": "When You Realized You Were the Option, Not the Priority",
     "style": "nostalgic",
     "script": "YOU WERE THE EXTRA\nkey on the ring\nI carried loose\nin my pocket\nclinking against the one\nthat actually started the car.\nI never lost you\njust stopped reaching\nfor the jingle\nthat didn\u2019t matter.\nSomewhere between then and now\nyou became the station\nI only scan\nwhen static fills the drive.",
@@ -820,5 +809,22 @@
       "wall"
     ],
     "themes": []
+  },
+  {
+    "topic": "The Friends Who Only Stayed For The Good Days",
+    "style": "lesson",
+    "script": "Sunlight brings out the easiest versions of people.\nThey are wonderful when the calendar is clear.\nThey love the laughter at the crowded table.\nThey applaud your victories from a safe distance.\nThen the weather changes.\nThe calendar gets heavy.\nThe room goes dark.\nAnd you look around to find an empty bench.\nYou learn who loves the weather, not you.",
+    "hash": "ef2a34b2b9fe4e0f41f92b6d084e601b",
+    "metaphors": [
+      "table",
+      "sun",
+      "ring",
+      "light",
+      "dark"
+    ],
+    "themes": [
+      "love",
+      "friendship_loss"
+    ]
   }
 ]
