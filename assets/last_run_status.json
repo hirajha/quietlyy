@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "What Healing Actually Looks Like"
+    "detail": "Falling For Someone Who Does Not Know"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "500 Server Error: Internal Server Error for url: https://graph.facebook.com/v22.0/17841439177937652/media?access_token=EAAXDATnOZAP8BRhftS6YcNj1JKicGjUZB0oQwZAu85wbhNO7B07HFwmxzaiIMgww1mxAkHugZA704uYBX64jv9790pwLZAiqItOYnFpXNUdYaJP8Ur16cuIm3tKDquznyG01LQ7vQ3iJTwFzT5nXT1WzzLevdWKqqTYmfhR7YclCcZAHZBdGWiw6CNBiZAN6mTOalgZDZD | API response: {\"error\":{\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"code\":2,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"Amdy-s1yehQrs0BgO-A5bma\"}}"
+    "result": "ok",
+    "detail": "18124901371952742"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/1pD8mgop_XQ"
+    "detail": "https://www.youtube.com/shorts/hEi0AKxXjQ4"
   }
 }
