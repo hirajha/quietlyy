@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When You Found Me",
-    "style": "wisdom",
-    "script": "the desert wind whispered\nwhen you found me\ni was not lost\njust waiting\nfor the shape of your shadow to stretch across mine.\n\nyears of dust had settled\nyet my edges stayed sharp\nlike stones the river forgot to smooth.\n\nyou didn\u2019t carry a lantern\nor call my name\nyou simply walked\nuntil the space between us\nbecame a place.",
-    "hash": "54066e280c6cd047669c5874512194c9",
-    "metaphors": [
-      "shadow",
-      "wind"
-    ],
-    "themes": [
-      "growth",
-      "grief_loss"
-    ]
-  },
-  {
     "topic": "The Beauty of an Unfinished Life",
     "style": "nostalgic",
     "script": "The way the morning light\nlingers\non your unmade bed\nlike it knows\nsomething you don\u2019t.\nYou leave the door ajar\nnot for the breeze\nbut for the stories\nthat haven\u2019t arrived yet.\nTHE SUNSET STILL WAITS\nfor your shadow to stretch\njust a little longer.\nyou let it.",
@@ -824,5 +810,15 @@
     "themes": [
       "self_worth"
     ]
+  },
+  {
+    "topic": "What Healing Actually Looks Like",
+    "style": "lesson",
+    "script": "Healing is not a peaceful room.\nIt is a demolition.\nYou have to tear down the entire structure.\nYou spent years building your own cage.\nForgiveness is not for them.\nIt is the weapon you use to drop the weight.\nYou keep waiting for an apology that never comes.\nClosure is something you have to manufacture yourself.\nYou survived the worst day already.\nNothing else can break you the same way.",
+    "hash": "56db569138c7c7c54b89fe9f30fe79b0",
+    "metaphors": [
+      "tea"
+    ],
+    "themes": []
   }
 ]
