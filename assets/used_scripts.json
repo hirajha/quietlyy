@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When You Realized You Were the Option, Not the Priority",
-    "style": "nostalgic",
-    "script": "YOU WERE THE EXTRA\nkey on the ring\nI carried loose\nin my pocket\nclinking against the one\nthat actually started the car.\nI never lost you\njust stopped reaching\nfor the jingle\nthat didn\u2019t matter.\nSomewhere between then and now\nyou became the station\nI only scan\nwhen static fills the drive.",
-    "hash": "8c0467d2fae388b518ba0b20828aa470",
-    "metaphors": [
-      "ring",
-      "star"
-    ],
-    "themes": [
-      "growth",
-      "grief_loss"
-    ]
-  },
-  {
     "topic": "When You Found Me",
     "style": "wisdom",
     "script": "the desert wind whispered\nwhen you found me\ni was not lost\njust waiting\nfor the shape of your shadow to stretch across mine.\n\nyears of dust had settled\nyet my edges stayed sharp\nlike stones the river forgot to smooth.\n\nyou didn\u2019t carry a lantern\nor call my name\nyou simply walked\nuntil the space between us\nbecame a place.",
@@ -825,6 +811,18 @@
     "themes": [
       "love",
       "friendship_loss"
+    ]
+  },
+  {
+    "topic": "What Pain Quietly Teaches You",
+    "style": "lesson",
+    "script": "Survival changes what you tolerate.\nYou stop explaining yourself to strangers.\nYou realize closure is something you give yourself.\nNot everyone deserves a front-row seat to your recovery.\nSome apologies are just fear dressed up as regret.\nBeing misunderstood is the price of protecting your peace.\nYou learn to survive the worst by becoming your own rescue.\nEventually, you stop waiting for an apology that is never coming.\nThe people who watched you drown rarely clap when you swim.",
+    "hash": "84406c50c8e226583c08c25258a19fdc",
+    "metaphors": [
+      "sun"
+    ],
+    "themes": [
+      "self_worth"
     ]
   }
 ]

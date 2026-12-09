@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "The Friends Who Only Stayed For The Good Days"
+    "detail": "What Pain Quietly Teaches You"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "ok",
-    "detail": "18111685313579952"
+    "result": "fail",
+    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18112991858305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/NJFEgiqVPbU"
+    "detail": "https://www.youtube.com/shorts/Oz2qhUK0HXY"
   }
 }
