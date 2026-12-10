@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "When You Stop Chasing People"
+    "detail": "Staying Too Long"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18113115095305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18140053436493298"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/wJITw472pww"
+    "detail": "https://www.youtube.com/shorts/5gNiPjIgpuk"
   }
 }

@@ -1,23 +1,5 @@
 [
   {
-    "file": "307c6d91_1.png",
-    "topic": "Grieving Someone Who Did Not Die",
-    "panel": 1,
-    "source": "fresh",
-    "timestamp": 1786569895,
-    "uses": 2,
-    "last_used": 1791933187
-  },
-  {
-    "file": "ae3c28c1_0.png",
-    "topic": "When People Show You Who They Are",
-    "panel": 0,
-    "source": "fresh",
-    "timestamp": 1786592196,
-    "uses": 2,
-    "last_used": 1791933187
-  },
-  {
     "file": "da99875b_1.png",
     "topic": "When People Show You Who They Are",
     "panel": 1,
@@ -3452,8 +3434,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1793023563,
-    "uses": 1,
-    "last_used": 1793043039
+    "uses": 2,
+    "last_used": 1796915055
   },
   {
     "file": "f02d1d70_1.png",
@@ -4486,13 +4468,31 @@
     "topic": "When You Stop Chasing People",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1796876657
+    "timestamp": 1796876657,
+    "uses": 1,
+    "last_used": 1796915055
   },
   {
     "file": "a924046d_1.png",
     "topic": "When You Stop Chasing People",
     "panel": 1,
     "source": "fresh",
-    "timestamp": 1796876661
+    "timestamp": 1796876661,
+    "uses": 1,
+    "last_used": 1796915055
+  },
+  {
+    "file": "6b014dfa_0.png",
+    "topic": "Staying Too Long",
+    "panel": 0,
+    "source": "fresh",
+    "timestamp": 1796915061
+  },
+  {
+    "file": "812a5b34_1.png",
+    "topic": "Staying Too Long",
+    "panel": 1,
+    "source": "fresh",
+    "timestamp": 1796915066
   }
 ]
