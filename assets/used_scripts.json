@@ -1,18 +1,5 @@
 [
   {
-    "topic": "The Smile That Hides Everything",
-    "style": "love",
-    "script": "It\u2019s not a smile. It\u2019s a pocket.\nYou tuck the whole sky inside it,\nfolding edges neatly.\nNo one sees the storm you carry,\njust the quiet gold of your teeth.\nBut sometimes,\nthe stitches unravel,\nand the stars spill out like loose change.\nI pick them up,\npress them back into your palm.\nKeep the night safe for me.\nsend this to them.",
-    "hash": "883fb6debd0864326a3c80d1bb4875e8",
-    "metaphors": [
-      "star",
-      "storm"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "What I Mean When I Say I Love You",
     "style": "emotional",
     "script": "We forget how heavy light can be.\nThe way it lingers\non the edges of your shadow,\nnot fading,\njust waiting for you to turn around.\nSome promises don\u2019t need words,\nthey hum in the quiet hum of the fridge,\nin the way your keys still jingle\nlike they did the first time.\nI won\u2019t ask you to stay,\nbut I\u2019ll leave the porch light on,\njust in case you\u2019re passing through.\nLet them know.",
@@ -811,6 +798,18 @@
     ],
     "themes": [
       "silence"
+    ]
+  },
+  {
+    "topic": "When People Show You Who They Are",
+    "style": "lesson",
+    "script": "Most apologies are just a bid to clear a conscience.\nThey want absolution without the accountability.\nWe accept the bare minimum because we are tired of fighting for the rest.\nYou excuse bad behavior because you remember their potential.\nPotential is just a fiction you keep writing for them.\nPeople reveal their character when the stakes cost them something.\nPay attention to who vanishes when the benefit disappears.\nYou cannot negotiate someone into treating you right.\nAcceptance means looking at who they are instead of who you hoped they would become.\nLoyalty is not a reward for history.",
+    "hash": "95aca7deb7cbcd001a632da8b1e25c51",
+    "metaphors": [
+      "tea"
+    ],
+    "themes": [
+      "nostalgia"
     ]
   }
 ]
