@@ -1,22 +1,5 @@
 [
   {
-    "topic": "You Are My Calm",
-    "style": "emotional",
-    "script": "There's a stillness that hums,\nlike a fridge in an empty kitchen.\nYou are the steady buzz,\nthe one I lean against\nwhen the world spins too loud.\nI don't need you to fix it,\njust stand there,\nquiet as a held breath,\nand let the noise\npass through me like wind.\nYou are my calm,\nnot the absence of storm,\nbut the hand I reach for in the dark.",
-    "hash": "304fb0f55bd7b62751f300929725085d",
-    "metaphors": [
-      "tea",
-      "noise",
-      "kitchen",
-      "dark",
-      "wind",
-      "storm"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "Why Peace Is Not the Absence of Storm",
     "style": "emotional",
     "script": "The porch swing still creaks at midnight.\nNot from wind,\njust the weight of what we carried.\nSome storms don\u2019t roar,\nthey settle in the joints of old wood,\nwarping the grain,\nbut never breaking it.\nThe quiet after isn\u2019t peace,\njust the shape of us,\nholding what we survived.\nYou\u2019ll recognize it,\nwhen the ache feels like home.",
@@ -821,5 +804,13 @@
     "themes": [
       "silence"
     ]
+  },
+  {
+    "topic": "When You Stop Chasing People",
+    "style": "lesson",
+    "script": "People do not leave you all at once.\nThey slip away in the gaps between your questions.\nYou notice the shrinking answers first.\nThen you notice your own persistence.\nChasing someone is a full-time job that pays in exhaustion.\nYou carry the weight of a conversation meant for two.\nAt some point, your hands just get tired.\nYou drop the rope.\nYou wait for them to pull.\nIt is terrifying to see who stays when you stop running.",
+    "hash": "c55188c3abc1f0d68431490ff160fa64",
+    "metaphors": [],
+    "themes": []
   }
 ]
