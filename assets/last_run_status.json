@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Being Too Kind In A Cruel World"
+    "detail": "The Person Behind My Smile"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18113243528305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18087797606721478"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/qpRpOa9ijnM"
+    "detail": "https://www.youtube.com/shorts/_cDuHv-LhRI"
   }
 }
