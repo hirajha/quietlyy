@@ -1,21 +1,5 @@
 [
   {
-    "topic": "The Moment You Stopped Hoping",
-    "style": "emotional",
-    "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
-    "hash": "65b8e0c9d2250d4aa60aa51ff4bb2d23",
-    "metaphors": [
-      "door",
-      "star",
-      "ceiling",
-      "ring",
-      "phone"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "Falling For Someone Who Does Not Know",
     "style": "emotional",
     "script": "The porch light stays on all night.\njust for you,\nthough you\u2019ll never walk up the steps.\nI trace your name\nin the condensation on my window,\nbut the glass forgets by morning.\nSome nights,\nI swear I hear your laugh\nin the static between radio stations.\nThe universe keeps sending signals,\nand I keep pretending not to notice.\nThis is how ghosts are made.\nquietly.",
@@ -799,6 +783,19 @@
     "themes": [
       "grief_loss",
       "self_worth"
+    ]
+  },
+  {
+    "topic": "The Love That Was Only Convenient",
+    "style": "lesson",
+    "script": "Convenience is a terrible substitute for devotion.\n\nWe mistake availability for affection.\n\nYou keep making room for someone who only shows up when it costs them nothing.\n\nThey want the comfort of your warmth without the weather.\n\nThat is not a relationship.\n\nThat is an arrangement.\n\nYou were their weather-proof shelter until the storm passed.\n\nAnd the moment the sky cleared, they forgot the address.\n\nSome people only love you when loving you is convenient.",
+    "hash": "129092b7fa6268cba7efdb91887de1d5",
+    "metaphors": [
+      "storm"
+    ],
+    "themes": [
+      "being_used",
+      "love"
     ]
   }
 ]
