@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T11:20:16.632583+00:00",
-  "total": 787,
+  "generated_at": "2026-12-13T17:00:29.058689+00:00",
+  "total": 805,
   "scripts": [
     {
       "id": 66,
@@ -11712,6 +11712,276 @@
       "quality_score": 7,
       "generated_at": "2026-11-29T11:27:10.810262+00:00",
       "fingerprint": "08a08167743e1488"
+    },
+    {
+      "id": 787,
+      "style": "nostalgic",
+      "topic": "Learning To Be Enough On Your Own",
+      "script": "Your coat hangs by the door\nwaiting for someone\nto wear it home.\n\nExcept\nnobody is coming.\n\nAnd for a long time\nthat quiet\nfelt like a punishment.\n\nUntil you realized\nyou never needed an audience\nto be whole.",
+      "visual_keywords": [
+        "empty coat hook",
+        "soft afternoon shadows",
+        "warm woolen sweater",
+        "calm quiet room"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-13T16:58:48.324369+00:00",
+      "fingerprint": "c35dabc908c8ebe9"
+    },
+    {
+      "id": 788,
+      "style": "emotional",
+      "topic": "Outgrowing People You Love",
+      "script": "People don't fall out of love all at once.\nIt happens in millimeters.\nYour steps get wider.\nand theirs stay small.\nYou still love the shape of their heart.\njust not the room it leaves you.\nGrowing away from someone you adore\nis a quiet sort of heartbreak.\ncarrying two lives in one chest.\nuntil you have to choose.\nand let them go.",
+      "visual_keywords": [
+        "foggy train platform",
+        "empty hallway",
+        "footprints in mud",
+        "morning mist"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-13T16:58:51.014521+00:00",
+      "fingerprint": "4e61cee1643aa71b"
+    },
+    {
+      "id": 789,
+      "style": "love",
+      "topic": "What Healing Actually Looks Like",
+      "script": "It doesn't hurt anymore. It just stays.\nLike a coat left on a chair\nlong after they've gone.\nQuietlyy,\nyou stopped turning to check the pillow\nnext to yours.\nThe quiet feels lighter now.\nnot heavy\njust empty.\nAnd for the first time in months,\nthe hallway doesn't echo.\nYou finally exhale.",
+      "visual_keywords": [
+        "empty chair",
+        "soft morning light",
+        "unmade bed",
+        "minimalist room"
+      ],
+      "quality_score": 9,
+      "generated_at": "2026-12-13T16:58:53.732851+00:00",
+      "fingerprint": "d2a62caa9e04a937"
+    },
+    {
+      "id": 790,
+      "style": "poetic",
+      "topic": "Why You Stopped Explaining Yourself",
+      "script": "Subtitles cost energy.\nI stopped printing them.\nPeople translate everything through their own bias anyway,\nand editing their scripts\nexhausts the ink.\nLet them narrate the fiction.\nWords left unsaid\nkeep the throat clear.\nPeace is a heavy coat\nfitted only for yourself.",
+      "visual_keywords": [
+        "inkwell",
+        "faded paper",
+        "empty chair",
+        "dust particles"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:58:59.304414+00:00",
+      "fingerprint": "511f3cacfbee72a3"
+    },
+    {
+      "id": 791,
+      "style": "poetic",
+      "topic": "What Rock Bottom Taught You",
+      "script": "Concrete remembers every heavy collapse.\nRoots learn patience\nunderneath the weight.\nGravity isn't cruel.\nIt is simply honest.\nWhen everything peels away,\nyou finally find\nthe solid bedrock\nbeneath your feet.\nNothing can pull you\nlower than the floor\nyou already own.",
+      "visual_keywords": [
+        "cracked concrete floor",
+        "bare roots underground",
+        "dust particles floating",
+        "monochrome horizon"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:01.536463+00:00",
+      "fingerprint": "535f1df523e94325"
+    },
+    {
+      "id": 792,
+      "style": "nostalgic",
+      "topic": "What Loneliness Actually Teaches You",
+      "script": "We keep an empty chair\ninside our chest\njust in case.\nWe learn to laugh\nat our own jokes\nin empty rooms.\nAnd somehow\nthe quiet\nstops feeling like a punishment\nand starts feeling\nlike a place\nwhere you finally\nlearn to breathe.",
+      "visual_keywords": [
+        "dust motes falling in a warm sunbeam",
+        "empty armchair by a warm wooden wall",
+        "soft shadows stretching across a hardwood floor",
+        "hands resting gently on a worn wooden surface"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:03.216265+00:00",
+      "fingerprint": "5ef9846f30235268"
+    },
+    {
+      "id": 793,
+      "style": "love",
+      "topic": "The Quiet Revolution of Self-Respect",
+      "script": "You left your coat on the back of my chair.\nand I didn't rush to hand it back.\nFor the first time in years,\nmy own heartbeat was louder than yours.\nWe spend so much of our lives\nshrinking to fit inside a pocket.\nQuietly.\nwithout a single argument.\nI am reclaiming every inch of floor space.\nYou can keep the memories.\nI am keeping myself.\nQuietlyy.",
+      "visual_keywords": [
+        "empty chair",
+        "morning light",
+        "soft sweater",
+        "minimalist room"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:04.453680+00:00",
+      "fingerprint": "f0ac72b45a713d04"
+    },
+    {
+      "id": 794,
+      "style": "emotional",
+      "topic": "Loving Someone Who Wouldn't Stay",
+      "script": "I still leave the hallway carpet empty\nfor the shoes that never return.\nI pull my coat closer\nin rooms that refuse to hold heat.\nThey said goodbye\nwith their hands still tucked in their pockets.\nNot once looking back\nto see the dust they kicked up.\nWe starve ourselves\njust to watch someone else eat.\nI won't call out your name anymore.\nsome hands were only meant to let go.",
+      "visual_keywords": [
+        "empty hallway",
+        "winter coat",
+        "falling leaves",
+        "distant figure"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:14.741875+00:00",
+      "fingerprint": "6de60233d1dd3789"
+    },
+    {
+      "id": 795,
+      "style": "poetic",
+      "topic": "What You Cannot Change and What You Can",
+      "script": "Rivers carve their stone beds.\nwithout asking permission.\nGranite refuses to yield.\nand yet the water bends it anyway.\nWe spend our mornings pushing at the tide.\nexhausting our palms.\non things that refuse to move.\nLet the current go.\nFocus on the roots of your own feet.\nThe ground beneath you stays.\nwaiting for your weight.\nYou can anchor yourself right here.",
+      "visual_keywords": [
+        "river stones",
+        "mossy riverbank",
+        "deep roots",
+        "forest floor"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:17.920219+00:00",
+      "fingerprint": "5e497004c125c562"
+    },
+    {
+      "id": 796,
+      "style": "love",
+      "topic": "What You Learned After Being Broken",
+      "script": "The scar isn't raw. Not anymore.\nIt just remembers the heat.\nYou stopped flinching when the kettle whistles\nand your coat stays dry on the hook.\nThey thought shattering you meant you'd stay broken,\nbut porcelain mends with gold.\nYou are not fragile.\nYou are just finally finished.\nand the pieces fit together without shaking.",
+      "visual_keywords": [
+        "amber light",
+        "steaming mug",
+        "shadows on wall",
+        "slow motion"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:33.929057+00:00",
+      "fingerprint": "1867e4d6fbeb6e4b"
+    },
+    {
+      "id": 797,
+      "style": "emotional",
+      "topic": "The Friends Who Only Stayed For The Good Days",
+      "script": "You are not empty. Not really.\njust tired of waiting for the calendar to warm up.\nThey packed their bags\nthe moment the afternoon chilled.\nLeaving behind a chair that forgot how to hold weight.\nSome hands only know how to applaud the bloom\nand let go the second leaves fall.\nYou kept the hallway open\nhoping someone would recognize the winter coat on the hook.\nThey love the weather you bring\nnot the person who makes the weather.\nNext time the skies turn gray\nlock your door.",
+      "visual_keywords": [
+        "empty chair",
+        "winter coat",
+        "falling leaves",
+        "closed door"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:43.030707+00:00",
+      "fingerprint": "a34fe96ab2ce99f6"
+    },
+    {
+      "id": 798,
+      "style": "emotional",
+      "topic": "How to Carry Loss Without Being Crushed",
+      "script": "You're folding their sweater for the third time today.\nnot because it needs it\njust because the wool still holds the shape of their shoulders.\nAnd you're wondering how something so weightless\ncan feel like carrying stone.\nSome mornings you wake up heavy\nand the world keeps spinning too fast\nwhile you are stuck in the hallway.\nHealing isn't a straight line\nit's letting the coat hang by the door\nand walking out anyway.",
+      "visual_keywords": [
+        "empty hallway",
+        "folded sweater",
+        "morning light",
+        "open door"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-13T16:59:44.821961+00:00",
+      "fingerprint": "59129fdfb68ffeb3"
+    },
+    {
+      "id": 799,
+      "style": "love",
+      "topic": "Learning To Be Enough On Your Own",
+      "script": "I folded your old wool sweater today.\nAnd didn't put it on.\nIt smelled like cedar and time.\nI used to wear it whenever the floorboards felt too cold.\nTonight the room is wide.\nAnd my shoulders belong only to me.\nThe hallway doesn't echo anymore.\nQuietlyy,\nyou learn how to fill your own chest.\nUntil every breath.\nIs enough.",
+      "visual_keywords": [
+        "wool sweater",
+        "empty hallway",
+        "warm lamplight",
+        "soft shadows"
+      ],
+      "quality_score": 9,
+      "generated_at": "2026-12-13T16:59:48.493593+00:00",
+      "fingerprint": "bd3bf86d6bbf46f6"
+    },
+    {
+      "id": 800,
+      "style": "nostalgic",
+      "topic": "Why You Stopped Explaining Yourself",
+      "script": "Some days\nyou save your words\nknowing\nthey would land like stones\nin deep water.\nYou used to offer\nevery piece of your mind\nhoping someone\nmight finally keep it safe.\nNow\nyou just nod\nand let them think\nwhatever makes them comfortable.",
+      "visual_keywords": [
+        "hands resting on ceramic mug",
+        "faded wallpaper in afternoon shadows",
+        "soft light through cotton curtains",
+        "empty hallway at dusk"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:50.392266+00:00",
+      "fingerprint": "c1797c94ebeee379"
+    },
+    {
+      "id": 801,
+      "style": "emotional",
+      "topic": "Being Too Kind In A Cruel World",
+      "script": "You still carry a spare sweater in case they are cold.\nEven in July.\nSoftness is not a costume you put on.\nIt is the weight of an open chest\nwalking through rooms made of stone.\nAnd people mistake your patience\nfor a floor they can walk all over.\nThey take your warmth\nand leave you shivering.\nNot because you are weak.\nBecause they forgot how to care.\nNever harden your edges\njust to match their cold.\nsend this to them.",
+      "visual_keywords": [
+        "lonely coat rack",
+        "frost on a window",
+        "single steaming mug",
+        "empty hallway"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T16:59:55.572308+00:00",
+      "fingerprint": "5140cc82958462c2"
+    },
+    {
+      "id": 802,
+      "style": "emotional",
+      "topic": "The People Who Disappear When It's Hard",
+      "script": "3 a.m. The hallway is completely still.\nand you reach for a hand\nthat was never meant to carry your weight\nThey were there for the easy laughter\nwhen the room was bright\nand the air was sweet\nbut the moment the ground split open\nthey quietly stepped backward\nleaving you to catch the falling sky alone\nSome people love you in the shallows\nand vanish the second you need depth.\nsend this to them.",
+      "visual_keywords": [
+        "hallway",
+        "empty",
+        "shadows",
+        "night"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T17:00:00.201660+00:00",
+      "fingerprint": "65e93ec9b421cd49"
+    },
+    {
+      "id": 803,
+      "style": "love",
+      "topic": "When Grief Becomes a Teacher",
+      "script": "It doesn't break. It just settles.\nlike dust on a coat left by the door.\nYou are not mourning the goodbye.\nand you are not waiting for a call.\nyou are simply learning the quiet geometry\nof an empty chair.\nhow the absence takes up space\nin the exact shape of a person.\nsending this to Quietlyy.",
+      "visual_keywords": [
+        "empty chair by a wall",
+        "dust motes in soft light",
+        "abandoned wool coat",
+        "minimalist quiet room"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T17:00:02.995180+00:00",
+      "fingerprint": "68d000c056a8978f"
+    },
+    {
+      "id": 804,
+      "style": "love",
+      "topic": "The Day You Chose Yourself",
+      "script": "Your sneakers sit by the door unpacked.\nAnd for the first Tuesday in years,\nyou didn't ask what they wanted for dinner.\nyou just made what you liked.\nThe salt fell heavy on the greens.\nand it tasted like your own.\nSome people mistake your patience for an empty room.\nwaiting for them to walk inside.\nand you spent so long keeping the lights on\nfor someone who only visited in the dark.\ntoday you finally locked the front.\nand kept the key.\nsend this to them.",
+      "visual_keywords": [
+        "cozy apartment interior",
+        "warm lighting",
+        "empty hallway",
+        "soft cinematic mood"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-13T17:00:08.533334+00:00",
+      "fingerprint": "9246aedbf9b25917"
     }
   ]
 }
