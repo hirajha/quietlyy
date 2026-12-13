@@ -1,18 +1,5 @@
 [
   {
-    "topic": "When You Love Someone Who Is Leaving",
-    "style": "emotional",
-    "script": "How do you name the ache\nwhen the suitcase is still open\nbut the room already echoes?\nNot goodbye,\njust the shape of air\nafter they step through.\nThe door doesn\u2019t slam,\njust sighs,\nsettles into its frame\nlike a tired shoulder.\nSome part of you stays unpacked,\nwaiting for the weight to shift back.\nLet them go.",
-    "hash": "6d0bc462964895731ac2015330b6c0d5",
-    "metaphors": [
-      "echo",
-      "door"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "The Moment You Stopped Hoping",
     "style": "emotional",
     "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
@@ -797,6 +784,20 @@
       "tea"
     ],
     "themes": [
+      "self_worth"
+    ]
+  },
+  {
+    "topic": "Why You Don't Beg To Be Loved",
+    "style": "lesson",
+    "script": "Respect is not something you beg for.\nThe moment you have to ask for it, it is gone.\nYou cannot negotiate your own worth into somebody else's schedule.\nAttention is cheap when you offer it to the wrong person.\nSome people only keep you around because you make it easy to stay.\nThey take your grace and call it weakness.\nThen they wonder why you stopped showing up.\nYou teach people how much you are willing to endure.\nStop paying a high price for low effort.\nNobody ever starved to death from lack of crumbs.",
+    "hash": "bbb33afc0eb2fc00abbacbfa69896314",
+    "metaphors": [
+      "star",
+      "tea"
+    ],
+    "themes": [
+      "grief_loss",
       "self_worth"
     ]
   }
