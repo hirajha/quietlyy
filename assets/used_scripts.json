@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Staying Too Long",
-    "style": "emotional",
-    "script": "The porch light still flickers at 3 a.m.\nnot for safety\njust habit\nSome nights I sit there\nwatching the moths circle the bulb\nand wonder if they ever tire of orbiting\nThe key still fits the lock\nbut the door creaks louder now\nlike it\u2019s warning me\nI could leave the key on the table\nwalk away\nbut the moths don\u2019t know how to stop.",
-    "hash": "4d0a9a739827046fa04ed65e7864f72f",
-    "metaphors": [
-      "porch",
-      "door",
-      "light",
-      "table"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "The Person Behind My Smile",
     "style": "emotional",
     "script": "How do you tell someone\nabout the weight\nthat lives behind your teeth,\nnot sadness,\njust the quiet hum\nof a radio tuned to static,\nSome days it\u2019s louder,\nothers it fades\nbut the dial never moves,\nThe smile isn\u2019t a lie,\njust the volume turned down,\nso the world can hear\nthe song I pretend to sing.",
@@ -793,6 +778,21 @@
     "themes": [
       "nostalgia",
       "moving_on"
+    ]
+  },
+  {
+    "topic": "What You Learned After Being Broken",
+    "style": "lesson",
+    "script": "Shattered trust changes the architecture of your instincts.\n\nYou stop taking apologies at face value.\n\nYou learn to watch what people do, while ignoring what they promise.\n\nSome doors close permanently.\n\nAnd you finally stop apologizing for locking them.\n\nSurvival requires a specific kind of coldness.\n\nYou trade your warmth for armor.\n\nIt is heavy.\n\nIt is necessary.\n\nYou don't heal by forgetting.\n\nYou heal by refusing to let them break you twice.",
+    "hash": "a56782e8850d7d1395a2042897843c77",
+    "metaphors": [
+      "armor",
+      "ring",
+      "door"
+    ],
+    "themes": [
+      "self_worth",
+      "heartbreak"
     ]
   }
 ]
