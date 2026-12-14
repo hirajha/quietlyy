@@ -1,18 +1,5 @@
 [
   {
-    "topic": "The Person Behind My Smile",
-    "style": "emotional",
-    "script": "How do you tell someone\nabout the weight\nthat lives behind your teeth,\nnot sadness,\njust the quiet hum\nof a radio tuned to static,\nSome days it\u2019s louder,\nothers it fades\nbut the dial never moves,\nThe smile isn\u2019t a lie,\njust the volume turned down,\nso the world can hear\nthe song I pretend to sing.",
-    "hash": "a1484fb15ac66345b89e7f6b30179a6e",
-    "metaphors": [
-      "song",
-      "radio"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "Silent Suffering Nobody Sees",
     "style": "emotional",
     "script": "4:17 a.m. The fridge hums alone.\nIt\u2019s not hunger,\njust the sound of something breathing.\nThe bruises on your ribs\nare pressed into the mattress,\nnot from fists,\nfrom carrying what you can\u2019t name.\nSome nights,\nthe weight doesn\u2019t even wake you.\nIt just sits,\na guest who never leaves,\nand you learn to sleep through the ache.\nThe house won\u2019t tell.",
@@ -793,6 +780,20 @@
     "themes": [
       "self_worth",
       "heartbreak"
+    ]
+  },
+  {
+    "topic": "What Rock Bottom Taught You",
+    "style": "lesson",
+    "script": "What do you call it when you finally hit the floor and realize nobody is coming to lift you?\nWe spend years running from empty pockets.\nThen the bottom drops out.\nAnd the panic stops.\nBecause there is nothing left to lose.\nYou thought the fall would break you.\nIt just stripped away the noise.\nYou learn who stays when the credit cards max out.\nYou learn who calls when the apartment is completely bare.\nRock bottom isn't a tragedy.\nIt is the exact moment you stop lying to yourself.\nSurvival is a quiet thing.\nSometimes you have to lose everything to finally own who you are.",
+    "hash": "fafb4b741fab6780d881313a03b00dc4",
+    "metaphors": [
+      "noise"
+    ],
+    "themes": [
+      "friendship_loss",
+      "silence",
+      "loneliness"
     ]
   }
 ]
