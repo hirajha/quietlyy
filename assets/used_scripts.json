@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Silent Suffering Nobody Sees",
-    "style": "emotional",
-    "script": "4:17 a.m. The fridge hums alone.\nIt\u2019s not hunger,\njust the sound of something breathing.\nThe bruises on your ribs\nare pressed into the mattress,\nnot from fists,\nfrom carrying what you can\u2019t name.\nSome nights,\nthe weight doesn\u2019t even wake you.\nIt just sits,\na guest who never leaves,\nand you learn to sleep through the ache.\nThe house won\u2019t tell.",
-    "hash": "1e7beeb950401054760699c316db93c0",
-    "metaphors": [],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "When Being Nice Made You A Target",
     "style": "lesson",
     "script": "Kindness is rarely seen as a boundary.\nRemember that quiet, eager trust?\nThe belief everyone deserved your best.\nYou offered grace.\nThey took advantage.\nNot out of need.\nBut because you let them.\nWe showed them where to aim.\nYour soft spots.\nYou were never a target.\nYou were the map.",
@@ -794,6 +784,19 @@
       "friendship_loss",
       "silence",
       "loneliness"
+    ]
+  },
+  {
+    "topic": "When People Show You Who They Are",
+    "style": "lesson",
+    "script": "Betrayal rarely arrives with noise.\nIt wears the exact face of your comfort.\nYou keep making excuses for behavior that dismantles you.\nBecause the truth of who they are is too heavy to carry.\nSo you invent a version of them that doesn't exist.\nForgiving potential is just punishing yourself for reality.\nPeople show you their limits on the first day.\nWe simply refuse to look.\nYou cannot negotiate someone into caring.\nAnd you cannot bleed enough to make them kind.\nWhen someone shows you who they are, believe the blueprint.\nNot the disguise.",
+    "hash": "4ac90eda5952a5dc5e9f8bc7d68680d9",
+    "metaphors": [
+      "ring",
+      "noise"
+    ],
+    "themes": [
+      "self_worth"
     ]
   }
 ]
