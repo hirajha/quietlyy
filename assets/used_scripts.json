@@ -1,18 +1,5 @@
 [
   {
-    "topic": "Friends Who Only Call When They Need You",
-    "style": "emotional",
-    "script": "Friday night. The fridge hums low.\nYour name lights up the screen,\nnot with hello,\njust a question mark,\nsoft as a door left ajar.\nThe hands that once passed you a drink\nnow only pass you the weight,\nthe same old script,\nthe same old need.\nI answer,\nnot out of kindness,\nbut the ghost of a habit.\nLet them go.",
-    "hash": "d9af484d279bc971c950895be7c0fcc3",
-    "metaphors": [
-      "light",
-      "door"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "The One I Think About First",
     "style": "emotional",
     "script": "How do you name the person\nwho lives in the first light of morning?\nNot the sunrise,\nbut the thought\nbefore your eyes open.\nSome memories\nare like a favorite sweater\u2014\nnot worn,\njust kept close enough to touch.\nThe one I reach for\nwhen the room is too quiet,\ntoo full,\ntoo anything.\nI don\u2019t call,\nI don\u2019t text,\nI just let the weight of them\nsettle like dust on my shoulders.\nLet them know.",
@@ -799,6 +786,18 @@
     ],
     "themes": [
       "loneliness"
+    ]
+  },
+  {
+    "topic": "Why You Don't Beg To Be Loved",
+    "style": "lesson",
+    "script": "There's a kind of tired that sleep cannot fix.\nIt lives in your chest.\nIt happens when you try to convince someone to care.\nWe call it patience.\nIt is actually humiliation.\nYou cannot negotiate devotion.\nYou cannot bargain for presence.\nThe moment you have to explain your worth is the exact moment you should walk away.\nStop handing people a map to treat you poorly.\nYou are not a project.\nYou are not an option.\nYou are the prize.",
+    "hash": "1c114a12649d4b12c292ce50d604c9b5",
+    "metaphors": [
+      "map"
+    ],
+    "themes": [
+      "self_worth"
     ]
   }
 ]
