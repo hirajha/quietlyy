@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When Being Nice Made You A Target",
-    "style": "lesson",
-    "script": "Kindness is rarely seen as a boundary.\nRemember that quiet, eager trust?\nThe belief everyone deserved your best.\nYou offered grace.\nThey took advantage.\nNot out of need.\nBut because you let them.\nWe showed them where to aim.\nYour soft spots.\nYou were never a target.\nYou were the map.",
-    "hash": "5999b0ebe903d2a533063ae01d5ced3e",
-    "metaphors": [
-      "map"
-    ],
-    "themes": [
-      "self_worth",
-      "nostalgia",
-      "silence"
-    ]
-  },
-  {
     "topic": "Friends Who Only Call When They Need You",
     "style": "emotional",
     "script": "Friday night. The fridge hums low.\nYour name lights up the screen,\nnot with hello,\njust a question mark,\nsoft as a door left ajar.\nThe hands that once passed you a drink\nnow only pass you the weight,\nthe same old script,\nthe same old need.\nI answer,\nnot out of kindness,\nbut the ghost of a habit.\nLet them go.",
@@ -797,6 +783,22 @@
     ],
     "themes": [
       "self_worth"
+    ]
+  },
+  {
+    "topic": "The Moment You Stopped Hoping",
+    "style": "emotional",
+    "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
+    "hash": "65b8e0c9d2250d4aa60aa51ff4bb2d23",
+    "metaphors": [
+      "door",
+      "star",
+      "phone",
+      "ceiling",
+      "ring"
+    ],
+    "themes": [
+      "loneliness"
     ]
   }
 ]
