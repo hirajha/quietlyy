@@ -46,8 +46,6 @@
     "The Text You Read But Did Not Reply To"
   ],
   "used_wisdom": [
-    "The Ancient Truth About Happiness",
-    "What Real Love Requires",
     "What Silence Teaches Us",
     "Why Suffering Transforms Us",
     "Finding Peace Within Yourself",
@@ -65,11 +63,13 @@
     "The Beauty of an Unfinished Life",
     "When Grief Becomes a Teacher",
     "The Quiet Revolution of Self-Respect",
-    "The Freedom of Acceptance"
+    "The Freedom of Acceptance",
+    "The Power of Small Moments",
+    "How to Carry Loss Without Being Crushed"
   ],
-  "last_style": "lesson",
+  "last_style": "wisdom",
   "last_regular_style": "lesson",
-  "videos_since_wisdom": 3,
+  "videos_since_wisdom": 0,
   "used_scene_keys": [
     "A man with tired eyes staring ",
     "Wide view of a dark city at ni",
@@ -94,7 +94,6 @@
     "Kahlil Gibran"
   ],
   "used_wisdom_quotes": [
-    "the soul becomes dyed with the very colour",
     "what you never say becomes the tide",
     "there\u2019s a lantern in your chest burning with stories",
     "a good traveler has no fixed plans.",
@@ -143,11 +142,11 @@
     "you possess the power to retreat within yourself.",
     "that the oak tree must break the earth",
     "that you cannot travel down the path",
-    "that you possess the capacity to withdraw inward"
+    "that you possess the capacity to withdraw inward",
+    "that the softest water carves the hardest stone."
   ],
   "lyria_last_429": "2026-06-05T12:37:44.338889+00:00",
   "recent_gallery_tracks": [
-    "2026-06-05_153827_d3f4f7.mp3",
     "2026-06-05_153606_63f17d.mp3",
     "2026-06-05_153555_7cd9b3.mp3",
     "2026-06-05_153627_53fd51.mp3",
@@ -166,7 +165,8 @@
     "2026-06-05_153806_9773e5.mp3",
     "2026-06-05_153711_704e70.mp3",
     "2026-06-05_153827_d3f4f7.mp3",
-    "2026-06-05_151550_7dfb17.mp3"
+    "2026-06-05_151550_7dfb17.mp3",
+    "2026-06-05_153756_4972f7.mp3"
   ],
   "recent_cc0_tracks": [
     "Kevin MacLeod - Aftermath",
@@ -175,11 +175,6 @@
     "Kevin MacLeod - Sad Trio"
   ],
   "used_lesson": [
-    "When Being Nice Made You A Target",
-    "Outgrowing People You Love",
-    "Why You Stopped Waiting For An Apology",
-    "The Strength In Walking Away",
-    "The Quiet Power Of Letting Go",
     "When You Have Nothing Left",
     "What Loneliness Actually Teaches You",
     "The People Who Disappear When It's Hard",
@@ -194,6 +189,11 @@
     "What You Owe Yourself",
     "Learning To Be Enough On Your Own",
     "The Love That Was Only Convenient",
-    "When You Finally Stopped Settling"
+    "When You Finally Stopped Settling",
+    "Why You Stopped Explaining Yourself",
+    "The Lesson In Every Goodbye",
+    "What Pain Quietly Teaches You",
+    "The People Who Leave When You Need Them Most",
+    "When Being Nice Made You A Target"
   ]
 }
