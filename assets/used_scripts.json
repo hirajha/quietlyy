@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When You Found Me",
-    "style": "wisdom",
-    "script": "the desert wind whispered\nwhen you found me\ni was not lost\njust waiting\nfor the shape of your shadow to stretch across mine.\n\nyears of dust had settled\nyet my edges stayed sharp\nlike stones the river forgot to smooth.\n\nyou didn\u2019t carry a lantern\nor call my name\nyou simply walked\nuntil the space between us\nbecame a place.",
-    "hash": "54066e280c6cd047669c5874512194c9",
-    "metaphors": [
-      "wind",
-      "shadow"
-    ],
-    "themes": [
-      "growth",
-      "grief_loss"
-    ]
-  },
-  {
     "topic": "The Beauty of an Unfinished Life",
     "style": "nostalgic",
     "script": "The way the morning light\nlingers\non your unmade bed\nlike it knows\nsomething you don\u2019t.\nYou leave the door ajar\nnot for the breeze\nbut for the stories\nthat haven\u2019t arrived yet.\nTHE SUNSET STILL WAITS\nfor your shadow to stretch\njust a little longer.\nyou let it.",
@@ -795,6 +781,18 @@
     "themes": [
       "growth",
       "heartbreak"
+    ]
+  },
+  {
+    "topic": "What Real Love Requires",
+    "style": "wisdom",
+    "script": "Rumi wrote\nthat love demands\nthe total burning\nof the map.\nWe spend years\ndrawing the borders\nof who we are\nwaiting for someone\nto cross safely.\nThen you meet them.\nAnd you hand over\nthe matches.\nBefore you realize\nyou are the ash.",
+    "hash": "077cfa7818b8450eba47c2b7543bb5d9",
+    "metaphors": [
+      "map"
+    ],
+    "themes": [
+      "love"
     ]
   }
 ]
