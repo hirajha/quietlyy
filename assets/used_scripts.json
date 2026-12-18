@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Why Peace Is Not the Absence of Storm",
-    "style": "emotional",
-    "script": "The porch swing still creaks at midnight.\nNot from wind,\njust the weight of what we carried.\nSome storms don\u2019t roar,\nthey settle in the joints of old wood,\nwarping the grain,\nbut never breaking it.\nThe quiet after isn\u2019t peace,\njust the shape of us,\nholding what we survived.\nYou\u2019ll recognize it,\nwhen the ache feels like home.",
-    "hash": "4d985a1afa36592863c9419b2dd0e65d",
-    "metaphors": [
-      "storm",
-      "wind",
-      "porch",
-      "rain"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "When You Stop Chasing People",
     "style": "lesson",
     "script": "Every connection has an invisible ledger.\nWe keep reaching, always first.\nUntil our spirit feels threadbare.\nYou stop initiating that one specific brand of coffee order.\nYou let the last interaction hang.\nThe empty space isn't quiet.\nIt simply exists, enormous.\nNo one fills it.\nYou realize you were the only current.",
@@ -786,5 +771,20 @@
     "hash": "35af112d901d3ebeaf45f611eebed187",
     "metaphors": [],
     "themes": []
+  },
+  {
+    "topic": "Loving Someone Who Wouldn't Stay",
+    "style": "lesson",
+    "script": "You don't miss them. You miss who you were.\nBefore you learned to shrink.\nBefore you started checking your phone for a name that stopped calling.\nAffection is not a debt.\nYou cannot pay someone into staying.\nSome people treat you like a temporary stop.\nWhile you built them a home.\nWaiting for someone to choose you is a slow surrender.\nYou cannot convince a ghost to hold your hand.\nReal love does not require an exit strategy.\nStop handing your loyalty to someone packing bags.\nThey were never yours to keep.\nThey were just passing through your life.",
+    "hash": "53cd41130dd9d6b73fae1c2aed6386b5",
+    "metaphors": [
+      "phone",
+      "star"
+    ],
+    "themes": [
+      "growth",
+      "love",
+      "grief_loss"
+    ]
   }
 ]
