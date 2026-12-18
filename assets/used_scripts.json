@@ -1,17 +1,5 @@
 [
   {
-    "topic": "When You Stop Chasing People",
-    "style": "lesson",
-    "script": "Every connection has an invisible ledger.\nWe keep reaching, always first.\nUntil our spirit feels threadbare.\nYou stop initiating that one specific brand of coffee order.\nYou let the last interaction hang.\nThe empty space isn't quiet.\nIt simply exists, enormous.\nNo one fills it.\nYou realize you were the only current.",
-    "hash": "0b28b7963107b7531c772504fa9f1d3f",
-    "metaphors": [
-      "coffee"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "The Smile That Hides Everything",
     "style": "love",
     "script": "It\u2019s not a smile. It\u2019s a pocket.\nYou tuck the whole sky inside it,\nfolding edges neatly.\nNo one sees the storm you carry,\njust the quiet gold of your teeth.\nBut sometimes,\nthe stitches unravel,\nand the stars spill out like loose change.\nI pick them up,\npress them back into your palm.\nKeep the night safe for me.\nsend this to them.",
@@ -785,6 +773,21 @@
       "growth",
       "love",
       "grief_loss"
+    ]
+  },
+  {
+    "topic": "What Loneliness Actually Teaches You",
+    "style": "lesson",
+    "script": "Nobody talks about the quiet audit of empty rooms.\nYou stop waiting for apologies that never arrive.\nSome names in your contacts are just ghost data now.\nWe spend years keeping score for people who stopped playing.\nLoyalty is not a disease, but it has symptoms.\nYou are not hard to love.\nYou are just tired of bargaining for the bare minimum.\nPeople do not drift away.\nThey leave the moment staying requires actual work.\nSomeday you will stop answering text messages out of habit.\nAnd realize nobody is reading the other side.",
+    "hash": "7fc7093deba139b4585aa818d5a7e5b9",
+    "metaphors": [
+      "text",
+      "ring",
+      "contact"
+    ],
+    "themes": [
+      "love",
+      "silence"
     ]
   }
 ]
