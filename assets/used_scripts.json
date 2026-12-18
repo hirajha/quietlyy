@@ -1,18 +1,5 @@
 [
   {
-    "topic": "The Smile That Hides Everything",
-    "style": "love",
-    "script": "It\u2019s not a smile. It\u2019s a pocket.\nYou tuck the whole sky inside it,\nfolding edges neatly.\nNo one sees the storm you carry,\njust the quiet gold of your teeth.\nBut sometimes,\nthe stitches unravel,\nand the stars spill out like loose change.\nI pick them up,\npress them back into your palm.\nKeep the night safe for me.\nsend this to them.",
-    "hash": "883fb6debd0864326a3c80d1bb4875e8",
-    "metaphors": [
-      "star",
-      "storm"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "What I Mean When I Say I Love You",
     "style": "emotional",
     "script": "We forget how heavy light can be.\nThe way it lingers\non the edges of your shadow,\nnot fading,\njust waiting for you to turn around.\nSome promises don\u2019t need words,\nthey hum in the quiet hum of the fridge,\nin the way your keys still jingle\nlike they did the first time.\nI won\u2019t ask you to stay,\nbut I\u2019ll leave the porch light on,\njust in case you\u2019re passing through.\nLet them know.",
@@ -788,6 +775,19 @@
     "themes": [
       "love",
       "silence"
+    ]
+  },
+  {
+    "topic": "The Courage to Begin Again",
+    "style": "wisdom",
+    "script": "Seneca wrote\nthat we are more often\nfrightened than hurt.\nand we suffer more\nin imagination\nthan in reality.\nyou stared at the blank page\nfor an hour today.\nwaiting for permission\nto ruin it with ink.\nthe ink was never the danger.\nthe clean sheet was.\nand you kept waiting.",
+    "hash": "bde1390ec364b8fe40b94f380820e45a",
+    "metaphors": [
+      "star"
+    ],
+    "themes": [
+      "grief_loss",
+      "heartbreak"
     ]
   }
 ]

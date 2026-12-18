@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "What Loneliness Actually Teaches You"
+    "detail": "The Courage to Begin Again"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18114159890305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18152768626561491"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/ttNi-yHcquA"
+    "detail": "https://www.youtube.com/shorts/BKk8JOgItHk"
   }
 }
