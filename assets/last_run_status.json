@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Why You Don't Beg To Be Loved"
+    "detail": "Why Closure Never Comes"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "ok",
-    "detail": "18481045561141131"
+    "result": "fail",
+    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18114402425305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/JkQDVAlQlow"
+    "detail": "https://www.youtube.com/shorts/Xi61BhTcApQ"
   }
 }

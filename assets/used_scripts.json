@@ -1,13 +1,5 @@
 [
   {
-    "topic": "Being Tired in Ways Sleep Cannot Fix",
-    "style": "love",
-    "script": "You\u2019re peeling an orange at midnight.\nThe rind spirals down like a tired question.\nNo one answers.\nSlowly the segments split,\ntoo bright,\ntoo much effort.\nYou press one to your tongue,\nbut the sweetness\ncan\u2019t dissolve the weight\nin your shoulders.\nThe juice drips.\nSend this to them.",
-    "hash": "20aa6e1b41bac28b41d3788ee28821fb",
-    "metaphors": [],
-    "themes": []
-  },
-  {
     "topic": "What I Never Said Out Loud",
     "style": "poetic",
     "script": "The clock hands never asked for my secrets.\nI fed them anyway,\ntiny crumbs of truth\nswallowed by the gears.\nSome nights,\nthe ticking grows teeth,\nchews through the dark\nlike a moth through wool.\nI let it.\nThe holes are where the light gets in,\nbut the light doesn\u2019t know my name.",
@@ -780,5 +772,16 @@
     "themes": [
       "self_worth"
     ]
+  },
+  {
+    "topic": "Why Closure Never Comes",
+    "style": "lesson",
+    "script": "When do you stop waiting for an apology that was never coming?\nWe spend years dissecting endings.\nWe search for a final sentence that makes the math work.\nClosure is a ghost story we invented.\nNobody ever comes back to explain.\nThey just leave.\nYou do not get a clean exit.\nYou get a lingering question.\nMost doors do not click shut.\nThey just stay half-open forever.\nYou have to learn to live in the draft.",
+    "hash": "2f08b937783429464de2bf80f93a74f8",
+    "metaphors": [
+      "ring",
+      "door"
+    ],
+    "themes": []
   }
 ]
