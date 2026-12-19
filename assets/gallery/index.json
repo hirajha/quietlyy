@@ -1,23 +1,5 @@
 [
   {
-    "file": "5797f3da_0.png",
-    "topic": "What I Mean When I Say I Love You",
-    "panel": 0,
-    "source": "fresh",
-    "timestamp": 1787125697,
-    "uses": 2,
-    "last_used": 1792519573
-  },
-  {
-    "file": "37bedc65_1.png",
-    "topic": "What I Mean When I Say I Love You",
-    "panel": 1,
-    "source": "fresh",
-    "timestamp": 1787125743,
-    "uses": 2,
-    "last_used": 1792538381
-  },
-  {
     "file": "a5b9773d_0.png",
     "topic": "When You Love Someone Who Is Leaving",
     "panel": 0,
@@ -3236,8 +3218,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1793911747,
-    "uses": 1,
-    "last_used": 1793950899
+    "uses": 2,
+    "last_used": 1797659804
   },
   {
     "file": "08aaf387_0.png",
@@ -4486,13 +4468,31 @@
     "topic": "The Courage to Begin Again",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1797621881
+    "timestamp": 1797621881,
+    "uses": 1,
+    "last_used": 1797659804
   },
   {
     "file": "6146e407_1.png",
     "topic": "The Courage to Begin Again",
     "panel": 1,
     "source": "fresh",
-    "timestamp": 1797621885
+    "timestamp": 1797621885,
+    "uses": 1,
+    "last_used": 1797659804
+  },
+  {
+    "file": "adfaebea_0.png",
+    "topic": "Staying Too Long",
+    "panel": 0,
+    "source": "fresh",
+    "timestamp": 1797659807
+  },
+  {
+    "file": "394a3066_1.png",
+    "topic": "Staying Too Long",
+    "panel": 1,
+    "source": "fresh",
+    "timestamp": 1797659812
   }
 ]
