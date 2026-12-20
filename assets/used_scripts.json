@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Falling For Someone Who Does Not Know",
-    "style": "emotional",
-    "script": "The porch light stays on all night.\njust for you,\nthough you\u2019ll never walk up the steps.\nI trace your name\nin the condensation on my window,\nbut the glass forgets by morning.\nSome nights,\nI swear I hear your laugh\nin the static between radio stations.\nThe universe keeps sending signals,\nand I keep pretending not to notice.\nThis is how ghosts are made.\nquietly.",
-    "hash": "2a00b5f7f9870384537351970c926728",
-    "metaphors": [
-      "porch",
-      "radio",
-      "wind",
-      "light",
-      "window",
-      "glass"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "Staying Too Long",
     "style": "emotional",
     "script": "The porch light still flickers at 3 a.m.\nnot for safety\njust habit\nSome nights I sit there\nwatching the moths circle the bulb\nand wonder if they ever tire of orbiting\nThe key still fits the lock\nbut the door creaks louder now\nlike it\u2019s warning me\nI could leave the key on the table\nwalk away\nbut the moths don\u2019t know how to stop.",
@@ -779,6 +762,20 @@
     ],
     "themes": [
       "loneliness"
+    ]
+  },
+  {
+    "topic": "Why You Stopped Waiting For An Apology",
+    "style": "lesson",
+    "script": "You aren't angry anymore.\nNot really.\nYou just stopped checking your notifications for their name.\nSome apologies never arrive.\nBecause the person who owes them doesn't care.\nYou keep waiting for an accountability that only exists in your head.\nClosure is a myth you invented to excuse their silence.\nForgiveness is not handing them peace.\nIt is locking the door.\nYou stop bleeding for people who refuse to look at the wound.",
+    "hash": "3857c0ffe28a382a441062f74df761b5",
+    "metaphors": [
+      "silence",
+      "door"
+    ],
+    "themes": [
+      "silence",
+      "heartbreak"
     ]
   }
 ]
