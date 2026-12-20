@@ -1,19 +1,5 @@
 [
   {
-    "topic": "What I Never Said Out Loud",
-    "style": "poetic",
-    "script": "The clock hands never asked for my secrets.\nI fed them anyway,\ntiny crumbs of truth\nswallowed by the gears.\nSome nights,\nthe ticking grows teeth,\nchews through the dark\nlike a moth through wool.\nI let it.\nThe holes are where the light gets in,\nbut the light doesn\u2019t know my name.",
-    "hash": "1f8df38c0aa0cfc32af064fe33598e3b",
-    "metaphors": [
-      "dark",
-      "wall",
-      "light"
-    ],
-    "themes": [
-      "growth"
-    ]
-  },
-  {
     "topic": "The Moment You Stopped Hoping",
     "style": "emotional",
     "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
@@ -783,5 +769,16 @@
       "door"
     ],
     "themes": []
+  },
+  {
+    "topic": "When People Show You Who They Are",
+    "style": "lesson",
+    "script": "People rarely leave without giving you a trailer first.\nWe just refuse to buy the ticket.\nExcuses are just polite departures.\nWe accept them because the alternative hurts.\nAttention is not a puzzle to solve.\nIf someone wants to stay close, they do.\nStop translating bad behavior into hidden affection.\nSome people only choose you when it's convenient.\nLoyalty is not something you negotiate.\nWhen people show you who they are, believe them the first time.",
+    "hash": "74ea2c524ab32429c8b339f3a593b89c",
+    "metaphors": [],
+    "themes": [
+      "being_used",
+      "heartbreak"
+    ]
   }
 ]
