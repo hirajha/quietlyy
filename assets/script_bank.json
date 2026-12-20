@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T17:00:29.058689+00:00",
-  "total": 805,
+  "generated_at": "2026-12-20T08:59:17.263564+00:00",
+  "total": 809,
   "scripts": [
     {
       "id": 66,
@@ -11982,6 +11982,66 @@
       "quality_score": 7,
       "generated_at": "2026-12-13T17:00:08.533334+00:00",
       "fingerprint": "9246aedbf9b25917"
+    },
+    {
+      "id": 805,
+      "style": "nostalgic",
+      "topic": "What Pain Quietly Teaches You",
+      "script": "The heavy winter coat\nhangs by the door\nlong after they left.\nYou walk past it\nand your shoulders drop\nwithout even knowing why.\nPain doesn't break you.\nIt teaches you\nhow to keep standing\nwhen the weight\nchanges\ncompletely.",
+      "visual_keywords": [
+        "winter coat",
+        "empty hallway",
+        "falling snow",
+        "warm tea"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-20T08:58:10.177068+00:00",
+      "fingerprint": "fdb7ea87e28ad1cc"
+    },
+    {
+      "id": 806,
+      "style": "nostalgic",
+      "topic": "The Love That Was Only Convenient",
+      "script": "They only knew your name\nwhen the room\nwent dark.\nAnd as soon as the floor\nstopped shaking\nthey found somewhere else\nto stand.\nYou were never a home\nto them.\nYou were just\nan umbrella\nthey borrowed\nuntil the rain\nstopped.",
+      "visual_keywords": [
+        "abandoned umbrella",
+        "empty hallway",
+        "shadows on floor",
+        "fading twilight"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-20T08:58:20.249084+00:00",
+      "fingerprint": "027a0c9e32a8a918"
+    },
+    {
+      "id": 807,
+      "style": "nostalgic",
+      "topic": "When You Stop Chasing People",
+      "script": "Your shoes stay by the door\nand nobody trips over them\nanymore.\nIt is cleaner now.\nQuiet.\nEmpty.\nAnd your hands still reach\nfor a coat that is no longer hanging there,\nwaiting for someone\nwho only learned to stay\nwhen the weather turned.\n",
+      "visual_keywords": [
+        "empty hallway",
+        "worn shoes",
+        "soft lighting",
+        "quiet interior"
+      ],
+      "quality_score": 9,
+      "generated_at": "2026-12-20T08:58:29.711989+00:00",
+      "fingerprint": "44fad46656fe65b3"
+    },
+    {
+      "id": 808,
+      "style": "love",
+      "topic": "What Loneliness Actually Teaches You",
+      "script": "The heavy coat stays on its hook.\nNot because winter is coming.\nBecause the hallway feels too wide without the weight of it.\nYou learned to walk through rooms without brushing the corners.\nAnd nobody told you how quiet the dust settles.\nWhen your own footsteps are the only answer you get.\nYou start to notice the way the teapot whistles just for one.\nAnd how the second mug gathered dust as a habit.\nLoneliness isn't an empty chair.\nIt's learning how to share your breath with the ceiling.\nAnd realizing the silence stopped sounding like a threat hours ago.",
+      "visual_keywords": [
+        "empty hallway",
+        "warm teapot",
+        "dust motes",
+        "soft light"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-20T08:58:44.877015+00:00",
+      "fingerprint": "4952bd3d0855b6fa"
     }
   ]
 }
