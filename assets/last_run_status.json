@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Why You Stopped Waiting For An Apology"
+    "detail": "Why Silence Became Your Answer"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18114598829305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18066019457807146"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/OU3Y4LBksqE"
+    "detail": "https://www.youtube.com/shorts/7kbpZMVxWv4"
   }
 }
