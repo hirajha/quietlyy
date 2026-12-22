@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Why You Stopped Waiting For An Apology",
-    "style": "lesson",
-    "script": "Some apologies never arrive.\nWaiting for them is a waste of your breathing.\nThey are busy protecting their own reflection.\nYou are busy carrying the damage they left.\nAn unsaid sorry does not mean you were wrong.\nIt just means they ran out of character.\nClosure is something you build for yourself.\nStop holding the door for someone who locked it from the inside.",
-    "hash": "bea3967a09c2d8221900a802d0fa45d7",
-    "metaphors": [
-      "door"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "The Cost Of Always Being Available",
     "style": "lesson",
     "script": "Availability is a slow form of erasure.\nWe mistake being reachable for being valued.\nYou answer instantly, every single time.\nThey stop checking if you are okay.\nBecause you never taught them how to worry.\nYou became a convenience, not a person.\nGratitude dies the moment sacrifice becomes expected.\nYou cannot starve yourself to feed someone else.\nAnd expect them to notice your empty plate.\nRespect is built on the boundaries you refuse to break.",
@@ -780,6 +768,18 @@
     ],
     "themes": [
       "silence"
+    ]
+  },
+  {
+    "topic": "What You Owe Yourself",
+    "style": "lesson",
+    "script": "You are not tired. Not from the day.\nYou are exhausted from carrying your own standards.\n\nYou keep lowering the bar to keep people close.\nThat is not patience.\nThat is self-abandonment dressed up as grace.\n\nNobody is coming to hand you your worth.\nYou have to stop billing yourself for someone else's comfort.\n\nYou owe yourself the same loyalty you keep wasting on everyone else.",
+    "hash": "5542c3a8e5b2221a4d8dc3c7211e828b",
+    "metaphors": [
+      "ring"
+    ],
+    "themes": [
+      "self_worth"
     ]
   }
 ]
