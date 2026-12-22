@@ -1,18 +1,5 @@
 [
   {
-    "topic": "Friends Who Only Call When They Need You",
-    "style": "emotional",
-    "script": "Friday night. The fridge hums low.\nYour name lights up the screen,\nnot with hello,\njust a question mark,\nsoft as a door left ajar.\nThe hands that once passed you a drink\nnow only pass you the weight,\nthe same old script,\nthe same old need.\nI answer,\nnot out of kindness,\nbut the ghost of a habit.\nLet them go.",
-    "hash": "d9af484d279bc971c950895be7c0fcc3",
-    "metaphors": [
-      "door",
-      "light"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "The One I Think About First",
     "style": "emotional",
     "script": "How do you name the person\nwho lives in the first light of morning?\nNot the sunrise,\nbut the thought\nbefore your eyes open.\nSome memories\nare like a favorite sweater\u2014\nnot worn,\njust kept close enough to touch.\nThe one I reach for\nwhen the room is too quiet,\ntoo full,\ntoo anything.\nI don\u2019t call,\nI don\u2019t text,\nI just let the weight of them\nsettle like dust on my shoulders.\nLet them know.",
@@ -780,6 +767,19 @@
       "roots"
     ],
     "themes": [
+      "love"
+    ]
+  },
+  {
+    "topic": "The People Who Leave When You Need Them Most",
+    "style": "lesson",
+    "script": "Disaster is a very accurate sorting mechanism.\nMost people only love you in theory.\nThey applaud your survival from a safe distance.\nThen they vanish when you actually need a hand.\nYou keep making excuses for their sudden absence.\nYou call it busy schedules.\nYou call it bad timing.\nStop lying to yourself.\nConvenience is not a relationship.\nSome people are fair-weather fans of your entire life.\nThey only want to clap when the score is already won.\nFair-weather friends become strangers the second it rains.",
+    "hash": "c56f4240a19afc9a8eb0ff0acb1604c5",
+    "metaphors": [
+      "rain"
+    ],
+    "themes": [
+      "friendship_loss",
       "love"
     ]
   }
