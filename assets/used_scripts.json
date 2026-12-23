@@ -1,20 +1,5 @@
 [
   {
-    "topic": "The People Who Disappear When It's Hard",
-    "style": "lesson",
-    "script": "You are not lonely. Not really.\nYou are just surrounded by people who vanish at the first sign of friction.\nThey love you on your clean days.\nThey are ghosts when your hands are shaking.\nWe collect people who only want the highlight reel.\nThen we wonder why nobody stays for the documentary.\nConvenience is not loyalty.\nPresence when it costs nothing is not devotion.\nYou stop calling because you know who answers.\nAnd who stays silent when the weather turns.\nSome people only reach for you with dry hands.\nReal people stay when the rain gets inside.",
-    "hash": "15ce6fc9354f80daa729f7a629f97394",
-    "metaphors": [
-      "rain",
-      "light"
-    ],
-    "themes": [
-      "love",
-      "loneliness",
-      "silence"
-    ]
-  },
-  {
     "topic": "The Love That Was Only Convenient",
     "style": "lesson",
     "script": "You aren't broken. Not quite.\nConvenience is a counterfeit for care.\nWe mistake availability for affection.\nThey only wanted you when the room was empty.\nAn emergency contact who vanishes by noon.\nYou stayed because the math was easy.\nBeing near someone shouldn't feel like exile.\nProximity is not devotion.\nYou didn't lose a partner.\nYou lost an audience of one.\nPeople keep you around to pass the hours.\nConvenience is just loneliness with better company.",
@@ -781,6 +766,19 @@
     "themes": [
       "being_used",
       "self_worth"
+    ]
+  },
+  {
+    "topic": "The Person Behind My Smile",
+    "style": "emotional",
+    "script": "How do you tell someone\nabout the weight\nthat lives behind your teeth,\nnot sadness,\njust the quiet hum\nof a radio tuned to static,\nSome days it\u2019s louder,\nothers it fades\nbut the dial never moves,\nThe smile isn\u2019t a lie,\njust the volume turned down,\nso the world can hear\nthe song I pretend to sing.",
+    "hash": "a1484fb15ac66345b89e7f6b30179a6e",
+    "metaphors": [
+      "song",
+      "radio"
+    ],
+    "themes": [
+      "silence"
     ]
   }
 ]
