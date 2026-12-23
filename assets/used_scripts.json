@@ -1,19 +1,5 @@
 [
   {
-    "topic": "The Cost Of Always Being Available",
-    "style": "lesson",
-    "script": "Availability is a slow form of erasure.\nWe mistake being reachable for being valued.\nYou answer instantly, every single time.\nThey stop checking if you are okay.\nBecause you never taught them how to worry.\nYou became a convenience, not a person.\nGratitude dies the moment sacrifice becomes expected.\nYou cannot starve yourself to feed someone else.\nAnd expect them to notice your empty plate.\nRespect is built on the boundaries you refuse to break.",
-    "hash": "1182cc839b7b75366578722a97e28fc8",
-    "metaphors": [
-      "star",
-      "plate"
-    ],
-    "themes": [
-      "self_worth",
-      "growth"
-    ]
-  },
-  {
     "topic": "The People Who Disappear When It's Hard",
     "style": "lesson",
     "script": "You are not lonely. Not really.\nYou are just surrounded by people who vanish at the first sign of friction.\nThey love you on your clean days.\nThey are ghosts when your hands are shaking.\nWe collect people who only want the highlight reel.\nThen we wonder why nobody stays for the documentary.\nConvenience is not loyalty.\nPresence when it costs nothing is not devotion.\nYou stop calling because you know who answers.\nAnd who stays silent when the weather turns.\nSome people only reach for you with dry hands.\nReal people stay when the rain gets inside.",
@@ -779,6 +765,21 @@
       "ring"
     ],
     "themes": [
+      "self_worth"
+    ]
+  },
+  {
+    "topic": "The Cost Of Always Being Available",
+    "style": "lesson",
+    "script": "When did it become easier to bleed than to say no?\n\nYou answer every call.\n\nYou clear your entire calendar.\n\nYou make yourself instantly accessible to people who wouldn't cross the street for you.\n\nAccessibility is not kindness.\n\nIt is just an invitation to be used.\n\nWe confuse patience with panic.\n\nWe stay available because we are terrified of being empty.\n\nStop answering every summons.\n\nSome people only value your time when you finally start charging them for it.",
+    "hash": "dc327297d70e4e9aa85916dbf357bdcc",
+    "metaphors": [
+      "ring",
+      "star",
+      "tree"
+    ],
+    "themes": [
+      "being_used",
       "self_worth"
     ]
   }
