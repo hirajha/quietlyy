@@ -1,18 +1,5 @@
 [
   {
-    "topic": "The Love That Was Only Convenient",
-    "style": "lesson",
-    "script": "You aren't broken. Not quite.\nConvenience is a counterfeit for care.\nWe mistake availability for affection.\nThey only wanted you when the room was empty.\nAn emergency contact who vanishes by noon.\nYou stayed because the math was easy.\nBeing near someone shouldn't feel like exile.\nProximity is not devotion.\nYou didn't lose a partner.\nYou lost an audience of one.\nPeople keep you around to pass the hours.\nConvenience is just loneliness with better company.",
-    "hash": "13b8039e8bce98755fdff426f2072bb2",
-    "metaphors": [
-      "contact"
-    ],
-    "themes": [
-      "grief_loss",
-      "heartbreak"
-    ]
-  },
-  {
     "topic": "What Loneliness Actually Teaches You",
     "style": "lesson",
     "script": "When did it become easier to vanish than to argue?\nYou stop taking up space in rooms you paid to enter.\nYou mistake accommodation for peace.\nYou think being low-maintenance makes you a better person.\nIt actually just makes you invisible.\nYou teach people how little of you they need.\nThen you get angry when they follow your instructions.\nAccepting crumbs does not make you humble.\nIt just trains you to starve in silence.",
@@ -776,6 +763,18 @@
     "metaphors": [
       "song",
       "radio"
+    ],
+    "themes": [
+      "silence"
+    ]
+  },
+  {
+    "topic": "When You Stop Chasing People",
+    "style": "lesson",
+    "script": "Energy is currency.\nMost people are just terrible investors.\nStop fronting the cost for people who refuse to deposit anything back.\nYou think you are being loyal.\nYou are just being useful.\nEventually, your hands get tired.\nSo you finally let go.\nThe silence that follows isn't emptiness.\nIt is the sound of your own standards.",
+    "hash": "78977494cd685f8475ee61c8dbd2409a",
+    "metaphors": [
+      "silence"
     ],
     "themes": [
       "silence"
