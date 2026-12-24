@@ -1,16 +1,5 @@
 [
   {
-    "topic": "What Healing Actually Looks Like",
-    "style": "lesson",
-    "script": "What do you call it when you finally outgrow the people you swore you'd never leave?\nHealing isn't a breakthrough.\nIt is exhausting.\nIt is the quiet horror of realizing your old life doesn't fit anymore.\nNobody warns you about the violence of shedding a version of yourself.\nYou have to leave half your history behind.\nSome people will call you cold for changing.\nLet them.\nGrowth is not a gentle art.\nIt is an eviction.",
-    "hash": "e52c71a9058eb7c03b5d7953f193ddea",
-    "metaphors": [],
-    "themes": [
-      "growth",
-      "silence"
-    ]
-  },
-  {
     "topic": "Learning to Belong to Yourself",
     "style": "wisdom",
     "script": "Marcus Aurelius wrote\nyou possess the power\nto retreat within yourself.\nthere is no quiet place\nmore untroubled.\nwe spend years packing suitcases\nfor places we never reach.\nwaiting for permission\nto unpack.\nforgetting the key\nwas always in your palm.\nyou are both the traveler\nand the destination.",
@@ -778,6 +767,19 @@
     ],
     "themes": [
       "silence"
+    ]
+  },
+  {
+    "topic": "What Rock Bottom Taught You",
+    "style": "lesson",
+    "script": "There's a quiet humiliation in hitting rock bottom.\nNobody applauds your survival.\nThey just watch to see if you stay down.\nDesperation is a terrible editor.\nIt makes you text the wrong names.\nIt makes you apologize for bleeding.\nThen the exhaustion finally arrives.\nYou stop fighting the fall.\nYou hit the floor.\nAnd you realize the floor holds your weight.\nNothing left to protect.\nNothing left to lose.\nScraping the bottom is the only way to find out what you are made of.",
+    "hash": "0f8be6036b9e2685b9646516ceae534f",
+    "metaphors": [
+      "text"
+    ],
+    "themes": [
+      "silence",
+      "loneliness"
     ]
   }
 ]

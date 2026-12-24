@@ -1,23 +1,5 @@
 [
   {
-    "file": "5ce27eb2_0.png",
-    "topic": "Falling For Someone Who Does Not Know",
-    "panel": 0,
-    "source": "fresh",
-    "timestamp": 1787493281,
-    "uses": 2,
-    "last_used": 1792864035
-  },
-  {
-    "file": "e2c21c4a_1.png",
-    "topic": "Falling For Someone Who Does Not Know",
-    "panel": 1,
-    "source": "fresh",
-    "timestamp": 1787493325,
-    "uses": 2,
-    "last_used": 1792907054
-  },
-  {
     "file": "3dfb33c0_0.png",
     "topic": "Staying Too Long",
     "panel": 0,
@@ -3083,8 +3065,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1794428362,
-    "uses": 1,
-    "last_used": 1794448816
+    "uses": 2,
+    "last_used": 1798143976
   },
   {
     "file": "5256db44_0.png",
@@ -4486,13 +4468,31 @@
     "topic": "Why Silence Became Your Answer",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1798123492
+    "timestamp": 1798123492,
+    "uses": 1,
+    "last_used": 1798143976
   },
   {
     "file": "a59700d6_1.png",
     "topic": "Why Silence Became Your Answer",
     "panel": 1,
     "source": "fresh",
-    "timestamp": 1798123497
+    "timestamp": 1798123497,
+    "uses": 1,
+    "last_used": 1798143976
+  },
+  {
+    "file": "5f80c170_0.png",
+    "topic": "What Rock Bottom Taught You",
+    "panel": 0,
+    "source": "fresh",
+    "timestamp": 1798143979
+  },
+  {
+    "file": "06ab3d98_1.png",
+    "topic": "What Rock Bottom Taught You",
+    "panel": 1,
+    "source": "fresh",
+    "timestamp": 1798143983
   }
 ]
