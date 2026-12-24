@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Learning to Trust the Journey",
-    "style": "wisdom",
-    "script": "Lao Tzu wrote\nthat the river does not strain\nto reach the ocean.\nit simply bends.\nWe spend years\npushing against the current.\nwondering why our hands bleed.\nThe water knew the way\nbefore we even stepped\ninto the cold water.\nWe are carried\nby things we cannot see.",
-    "hash": "f32be012348b2b121610d2e6eae13b55",
-    "metaphors": [
-      "ring",
-      "rain",
-      "ocean"
-    ],
-    "themes": []
-  },
-  {
     "topic": "What Healing Actually Looks Like",
     "style": "lesson",
     "script": "What do you call it when you finally outgrow the people you swore you'd never leave?\nHealing isn't a breakthrough.\nIt is exhausting.\nIt is the quiet horror of realizing your old life doesn't fit anymore.\nNobody warns you about the violence of shedding a version of yourself.\nYou have to leave half your history behind.\nSome people will call you cold for changing.\nLet them.\nGrowth is not a gentle art.\nIt is an eviction.",
@@ -777,6 +765,19 @@
     "themes": [
       "self_worth",
       "love"
+    ]
+  },
+  {
+    "topic": "Why Silence Became Your Answer",
+    "style": "lesson",
+    "script": "Explanation is a slow surrender of your dignity.\nEvery time you over-explain your boundaries, you invite debate.\nPeople who want to understand you don't need a presentation.\nExcuses are just guilt dressed up in nicer clothes.\nYou spend years arguing with people who are committed to misunderstanding you.\nWithdrawal is sharper than any insult.\nPeace is more expensive than winning an argument.\nWhen respect requires a lecture, it has already expired.\nSilence is the only answer that demands no translation.",
+    "hash": "961a21ece0f6f458f6960fd11041f76b",
+    "metaphors": [
+      "sun",
+      "silence"
+    ],
+    "themes": [
+      "silence"
     ]
   }
 ]
