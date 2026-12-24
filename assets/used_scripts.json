@@ -1,20 +1,5 @@
 [
   {
-    "topic": "What Loneliness Actually Teaches You",
-    "style": "lesson",
-    "script": "When did it become easier to vanish than to argue?\nYou stop taking up space in rooms you paid to enter.\nYou mistake accommodation for peace.\nYou think being low-maintenance makes you a better person.\nIt actually just makes you invisible.\nYou teach people how little of you they need.\nThen you get angry when they follow your instructions.\nAccepting crumbs does not make you humble.\nIt just trains you to starve in silence.",
-    "hash": "99eb3c9128512649a59c8708ba8b3e45",
-    "metaphors": [
-      "tea",
-      "silence",
-      "rain",
-      "star"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "Learning to Trust the Journey",
     "style": "wisdom",
     "script": "Lao Tzu wrote\nthat the river does not strain\nto reach the ocean.\nit simply bends.\nWe spend years\npushing against the current.\nwondering why our hands bleed.\nThe water knew the way\nbefore we even stepped\ninto the cold water.\nWe are carried\nby things we cannot see.",
@@ -778,6 +763,20 @@
     ],
     "themes": [
       "silence"
+    ]
+  },
+  {
+    "topic": "Why You Don't Beg To Be Loved",
+    "style": "lesson",
+    "script": "Why do you keep explaining your worth to people who already discounted it?\nConvincing someone to choose you is a slow surrender.\nYou trade pieces of your dignity for scraps of attention.\nThat is not a relationship.\nThat is an audition.\nReal value doesn't require a PR campaign.\nYou cannot negotiate your way into devotion.\nBegging for love only teaches you how to kneel.\nSome doors are meant to stay shut.",
+    "hash": "3ce6d98e41cd8bee908f457162e49f61",
+    "metaphors": [
+      "door",
+      "tea"
+    ],
+    "themes": [
+      "self_worth",
+      "love"
     ]
   }
 ]
