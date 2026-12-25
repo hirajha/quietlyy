@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Learning To Be Enough On Your Own"
+    "detail": "What Silence Teaches Us"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18115187495305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18086103110741432"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/LIqsa7AMw6s"
+    "detail": "https://www.youtube.com/shorts/Tsz-WMQbAIc"
   }
 }

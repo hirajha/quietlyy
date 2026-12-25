@@ -1,16 +1,5 @@
 [
   {
-    "topic": "What Rock Bottom Taught You",
-    "style": "lesson",
-    "script": "Rock bottom has no floor.\nJust when you think you have hit the absolute floor, the wood gives way.\nAnd that is the exact moment everything changes.\nYou stop waiting for someone to save you.\nYou stop bargaining with bad habits.\nYou realize nobody is coming down here to pull you up.\nYou have to climb out using your bare hands.\nEvery excuse you ever made turns to dust.\nYou finally meet the person you actually are.\nNot the version you pretended to be.\nNot the version you hoped to become.\nSurvival strips away every lie you ever told yourself.\nAnd what is left behind is unbreakable.",
-    "hash": "f590cbdd5bd58bc121705a8532d8d4d1",
-    "metaphors": [],
-    "themes": [
-      "grief_loss",
-      "loneliness"
-    ]
-  },
-  {
     "topic": "When You Stop Chasing People",
     "style": "lesson",
     "script": "Exhaustion is just affection running out of fuel.\n\nYou cannot audit someone else's effort for them.\n\nEventually, you get tired of inventing reasons for their absence.\n\nWe mistake persistence for loyalty when it is only begging.\n\nStopping the pursuit feels like dropping a heavy stone.\n\nYour hands will sting from letting go.\n\nThen you realize the weight was never yours to carry.\n\nSome people only stay as long as you chase them.",
@@ -783,6 +772,21 @@
     "themes": [
       "grief_loss",
       "loneliness"
+    ]
+  },
+  {
+    "topic": "What Silence Teaches Us",
+    "style": "wisdom",
+    "script": "To the one who sits in the hallway when the argument stops...\n\nLao Tzu wrote\nthat without the empty space\nbetween the walls\na house is just a cage.\n\nI used to fill every breath with talking.\njust to keep the shadows small.\n\nnow I watch the dust settle in the hallway.\nand nothing needs to be fixed.",
+    "hash": "d1680e7b7ccd0b5e3314686fa99dda07",
+    "metaphors": [
+      "shadow",
+      "hallway",
+      "wall"
+    ],
+    "themes": [
+      "being_used",
+      "nostalgia"
     ]
   }
 ]
