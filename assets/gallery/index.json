@@ -1,23 +1,5 @@
 [
   {
-    "file": "3dfb33c0_0.png",
-    "topic": "Staying Too Long",
-    "panel": 0,
-    "source": "fresh",
-    "timestamp": 1787512895,
-    "uses": 2,
-    "last_used": 1792907054
-  },
-  {
-    "file": "fa893b15_1.png",
-    "topic": "Staying Too Long",
-    "panel": 1,
-    "source": "fresh",
-    "timestamp": 1787512940,
-    "uses": 2,
-    "last_used": 1792931262
-  },
-  {
     "file": "85368244_0.png",
     "topic": "The Person Behind My Smile",
     "panel": 0,
@@ -3074,8 +3056,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1794448822,
-    "uses": 1,
-    "last_used": 1794470373
+    "uses": 2,
+    "last_used": 1798183546
   },
   {
     "file": "5200d0b5_1.png",
@@ -4486,13 +4468,31 @@
     "topic": "What Rock Bottom Taught You",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1798143979
+    "timestamp": 1798143979,
+    "uses": 1,
+    "last_used": 1798183546
   },
   {
     "file": "06ab3d98_1.png",
     "topic": "What Rock Bottom Taught You",
     "panel": 1,
     "source": "fresh",
-    "timestamp": 1798143983
+    "timestamp": 1798143983,
+    "uses": 1,
+    "last_used": 1798183546
+  },
+  {
+    "file": "54f41c69_0.png",
+    "topic": "Learning To Be Enough On Your Own",
+    "panel": 0,
+    "source": "fresh",
+    "timestamp": 1798183549
+  },
+  {
+    "file": "7f6ee1ab_1.png",
+    "topic": "Learning To Be Enough On Your Own",
+    "panel": 1,
+    "source": "fresh",
+    "timestamp": 1798183554
   }
 ]

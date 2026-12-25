@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Learning to Belong to Yourself",
-    "style": "wisdom",
-    "script": "Marcus Aurelius wrote\nyou possess the power\nto retreat within yourself.\nthere is no quiet place\nmore untroubled.\nwe spend years packing suitcases\nfor places we never reach.\nwaiting for permission\nto unpack.\nforgetting the key\nwas always in your palm.\nyou are both the traveler\nand the destination.",
-    "hash": "eb986daf2be25c80536736ddb5c6c35d",
-    "metaphors": [],
-    "themes": [
-      "silence",
-      "grief_loss"
-    ]
-  },
-  {
     "topic": "What Rock Bottom Taught You",
     "style": "lesson",
     "script": "Rock bottom has no floor.\nJust when you think you have hit the absolute floor, the wood gives way.\nAnd that is the exact moment everything changes.\nYou stop waiting for someone to save you.\nYou stop bargaining with bad habits.\nYou realize nobody is coming down here to pull you up.\nYou have to climb out using your bare hands.\nEvery excuse you ever made turns to dust.\nYou finally meet the person you actually are.\nNot the version you pretended to be.\nNot the version you hoped to become.\nSurvival strips away every lie you ever told yourself.\nAnd what is left behind is unbreakable.",
@@ -779,6 +768,20 @@
     ],
     "themes": [
       "silence",
+      "loneliness"
+    ]
+  },
+  {
+    "topic": "Learning To Be Enough On Your Own",
+    "style": "lesson",
+    "script": "Independence is an acquired taste.\nMost people spend their lives acquiring approval instead.\nNeeding someone is not the same as missing them.\nWe confuse company with completeness.\nBeing alone is only terrifying until it is yours.\nNobody is coming to save your schedule.\nStop waiting for permission to choose yourself.\nAttachment is not devotion.\nSometimes the hardest person to forgive is the one who stayed too long.\nYou are the only home you cannot evict.",
+    "hash": "d2cc1b0d16d8e11bb808b2e325dcf33c",
+    "metaphors": [
+      "tea",
+      "ring"
+    ],
+    "themes": [
+      "grief_loss",
       "loneliness"
     ]
   }
