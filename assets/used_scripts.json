@@ -1,20 +1,5 @@
 [
   {
-    "topic": "The People Who Leave When You Need Them Most",
-    "style": "lesson",
-    "script": "There's a specific kind of cold that comes from empty folding chairs.\nYou answer the phone when it rings at midnight.\nYou clear your schedule for their wreckage.\nThen your roof caves in.\nYour phone stays dead silent.\nYou learn the exact price of convenience.\nThey weren't your people.\nThey were just tourists in your panic.\nFair-weather loyalty is just disguised desertion.\nPeople don't vanish because they are busy.\nThey vanish because they were only here for the sunshine.",
-    "hash": "c7f065c28125ef1ff2b97c9abfb2108d",
-    "metaphors": [
-      "sun",
-      "ring",
-      "phone",
-      "chair"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "What Rock Bottom Taught You",
     "style": "lesson",
     "script": "Nobody talks about the debt of building your life twice.\nYou lose friends who only knew the version of you that broke.\nPeople prefer your potential over your mess.\nUntil the mess starts paying rent.\nThen they call it a burden.\nWe spend years apologizing for surviving.\nTo people who never had to.\nRock bottom does not teach you grace.\nIt teaches you subtraction.\nYou stop carrying people who refuse to lift their feet.",
@@ -784,6 +769,20 @@
     "metaphors": [],
     "themes": [
       "loneliness"
+    ]
+  },
+  {
+    "topic": "The Cost Of Always Being Available",
+    "style": "lesson",
+    "script": "You're not tired. Not really.\n\nYou're just exhausted from handing out keys to people who never learned how to knock.\n\nAccessibility is not a virtue when it costs you your peace.\n\nEvery time you answer a call you wanted to ignore, you teach them your boundaries are optional.\n\nBeing easy to reach does not make you hard to leave.\n\nDrop the rope.\n\nLet them miss the convenience of you.\n\nAvailability without boundaries is just self-abandonment disguised as kindness.",
+    "hash": "c4b009e3d75a478ba706846136ea70a5",
+    "metaphors": [
+      "keys",
+      "tea"
+    ],
+    "themes": [
+      "grief_loss",
+      "growth"
     ]
   }
 ]

@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Silent Suffering Nobody Sees"
+    "detail": "The Cost Of Always Being Available"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "ok",
-    "detail": "18367302505216245"
+    "result": "fail",
+    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18115334552305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/tmy4Z8cWFQc"
+    "detail": "https://www.youtube.com/shorts/MQbNgxF61c4"
   }
 }
