@@ -1,19 +1,5 @@
 [
   {
-    "topic": "What Rock Bottom Taught You",
-    "style": "lesson",
-    "script": "Nobody talks about the debt of building your life twice.\nYou lose friends who only knew the version of you that broke.\nPeople prefer your potential over your mess.\nUntil the mess starts paying rent.\nThen they call it a burden.\nWe spend years apologizing for surviving.\nTo people who never had to.\nRock bottom does not teach you grace.\nIt teaches you subtraction.\nYou stop carrying people who refuse to lift their feet.",
-    "hash": "2683ad8e0eef72c459e7166306f2de1d",
-    "metaphors": [
-      "star",
-      "tea"
-    ],
-    "themes": [
-      "friendship_loss",
-      "heartbreak"
-    ]
-  },
-  {
     "topic": "When You Stop Chasing People",
     "style": "lesson",
     "script": "Effort is not a finite currency.\nYet we hand it to people who charge interest.\nThere is a precise morning you stop double-texting.\nYou put down the burden of carrying two halves.\nNobody applauds when you quit chasing.\nThey just notice how heavy you were before.\nAvailability is often mistaken for devotion.\nSome people only reach out when the queue is empty.\nYou stop auditioning for roles in lives that locked the casting door.\nDignity looks a lot like walking away while they are still talking.\nSilence is the only boundary that requires no translation.",
@@ -783,6 +769,19 @@
     "themes": [
       "grief_loss",
       "growth"
+    ]
+  },
+  {
+    "topic": "Being Too Kind In A Cruel World",
+    "style": "lesson",
+    "script": "Kindness is often mistaken for permission.\nPeople take what you offer, then resent the hand that gives.\nDefense mechanisms look like cruelty from the outside.\nYou keep bleeding softness into a room that demands armor.\nAt some point, accommodation becomes complicity.\nProtection does not require you to become a villain.\nBoundaries are just the price of your own peace.\nStop apologizing for locking a door you built yourself.",
+    "hash": "757547c165ebc14d3f8859c6c4398a49",
+    "metaphors": [
+      "door",
+      "armor"
+    ],
+    "themes": [
+      "grief_loss"
     ]
   }
 ]
