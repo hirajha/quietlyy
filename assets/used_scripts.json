@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When Being Nice Made You A Target",
-    "style": "lesson",
-    "script": "You're not too nice. You're just terrified of being the villain.\n\nThere was a time when swallowing your anger felt like keeping the peace.\n\nWe mistake endurance for virtue.\n\nYou keep the door open for the people who broke the lock.\n\nKindness without a spine is just an invitation to be used.\n\nThey didn't cross your boundary.\n\nYou paved right over it.\n\nWhen you never say no, your yes loses all its weight.\n\nStop mistaking your fear of conflict for high character.",
-    "hash": "68843cb0ab97ab0b42bbd29c6c438610",
-    "metaphors": [
-      "wall",
-      "door"
-    ],
-    "themes": [
-      "heartbreak",
-      "being_used"
-    ]
-  },
-  {
     "topic": "The People Who Leave When You Need Them Most",
     "style": "lesson",
     "script": "There's a specific kind of cold that comes from empty folding chairs.\nYou answer the phone when it rings at midnight.\nYou clear your schedule for their wreckage.\nThen your roof caves in.\nYour phone stays dead silent.\nYou learn the exact price of convenience.\nThey weren't your people.\nThey were just tourists in your panic.\nFair-weather loyalty is just disguised desertion.\nPeople don't vanish because they are busy.\nThey vanish because they were only here for the sunshine.",
@@ -788,6 +774,16 @@
     "themes": [
       "grief_loss",
       "heartbreak"
+    ]
+  },
+  {
+    "topic": "Silent Suffering Nobody Sees",
+    "style": "emotional",
+    "script": "4:17 a.m. The fridge hums alone.\nIt\u2019s not hunger,\njust the sound of something breathing.\nThe bruises on your ribs\nare pressed into the mattress,\nnot from fists,\nfrom carrying what you can\u2019t name.\nSome nights,\nthe weight doesn\u2019t even wake you.\nIt just sits,\na guest who never leaves,\nand you learn to sleep through the ache.\nThe house won\u2019t tell.",
+    "hash": "1e7beeb950401054760699c316db93c0",
+    "metaphors": [],
+    "themes": [
+      "loneliness"
     ]
   }
 ]
