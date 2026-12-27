@@ -1,16 +1,5 @@
 [
   {
-    "topic": "How to Carry Loss Without Being Crushed",
-    "style": "wisdom",
-    "script": "Buddha taught\nthat you cannot travel\ndown the path\nuntil you have become\nthe path itself.\nWe spend our lives dropping luggage.\nExpecting the weight\nto finally belong to someone else.\nOr hoping the road\nwill smooth its stones for us.\nIt never does.\nYou just get wider shoulders.",
-    "hash": "5d9e1616a3be9dd6e8d7695780e17801",
-    "metaphors": [
-      "road",
-      "path"
-    ],
-    "themes": []
-  },
-  {
     "topic": "The Moment You Stopped Hoping",
     "style": "emotional",
     "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
@@ -782,5 +771,15 @@
       "self_worth",
       "loneliness"
     ]
+  },
+  {
+    "topic": "Finding Peace Within Yourself",
+    "style": "wisdom",
+    "script": "Buddha taught\nyou are your own refuge.\nno one else can\nand no one else may.\nwe keep waiting for a hand\nto steady the floorboards beneath us.\nforgetting the timber was ours\nto cut all along.\nthe weight lifts\nwhen you finally stop asking the house\nto feel like a home.",
+    "hash": "029230c21d51079b6036d77ebe89a96a",
+    "metaphors": [
+      "tea"
+    ],
+    "themes": []
   }
 ]

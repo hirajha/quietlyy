@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Loving Someone Who Wouldn't Stay"
+    "detail": "Finding Peace Within Yourself"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "fail",
-    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18115453472305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "result": "ok",
+    "detail": "18426971047157548"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/d1dqK1N0T0Y"
+    "detail": "https://www.youtube.com/shorts/qvclfRSfFCo"
   }
 }
