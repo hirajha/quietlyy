@@ -1,18 +1,5 @@
 [
   {
-    "topic": "When Grief Becomes a Teacher",
-    "style": "wisdom",
-    "script": "Kahlil Gibran wrote\nthat the oak tree\nmust break the earth\nbefore it can stand tall.\nyou spent months\nwatering a grave\nwondering why nothing bloomed.\nthen you realized\nthe soil had to turn\nto teach you\nhow deep your roots\nalready go.",
-    "hash": "b49423d81ca025617dfe87f272868b5a",
-    "metaphors": [
-      "ring",
-      "roots",
-      "tree",
-      "tea"
-    ],
-    "themes": []
-  },
-  {
     "topic": "How to Carry Loss Without Being Crushed",
     "style": "wisdom",
     "script": "Buddha taught\nthat you cannot travel\ndown the path\nuntil you have become\nthe path itself.\nWe spend our lives dropping luggage.\nExpecting the weight\nto finally belong to someone else.\nOr hoping the road\nwill smooth its stones for us.\nIt never does.\nYou just get wider shoulders.",
@@ -783,6 +770,17 @@
     "themes": [
       "loneliness",
       "love"
+    ]
+  },
+  {
+    "topic": "Loving Someone Who Wouldn't Stay",
+    "style": "lesson",
+    "script": "People do not leave because you were too much.\nThey leave because they were never willing to carry enough.\nAttachment is not the same thing as devotion.\nSome people want the destination without the weather.\nYou spent months shrinking to fit into closed hands.\nLoyalty is not a trap you keep locking from the inside.\nAffection should never require a permanent apology.\nYou cannot negotiate someone into choosing you.\nSometimes the bravest exit is the one you take alone.\nReal commitment does not need an escape route.",
+    "hash": "efcc594515d8b6f7dd137f5806493cae",
+    "metaphors": [],
+    "themes": [
+      "self_worth",
+      "loneliness"
     ]
   }
 ]
