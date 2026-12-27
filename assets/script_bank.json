@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T08:59:17.263564+00:00",
-  "total": 809,
+  "generated_at": "2026-12-27T09:50:43.716489+00:00",
+  "total": 824,
   "scripts": [
     {
       "id": 66,
@@ -12042,6 +12042,231 @@
       "quality_score": 7,
       "generated_at": "2026-12-20T08:58:44.877015+00:00",
       "fingerprint": "4952bd3d0855b6fa"
+    },
+    {
+      "id": 809,
+      "style": "love",
+      "topic": "The People Who Disappear When It's Hard",
+      "script": "Your winter coat still hangs by the door.\nWaiting for weather that requires bravery.\nSome hands are made for easy skies.\nAnd fold completely\nwhen the wind gets loud.\nThey love the quiet house you built.\nand pack their bags\nthe moment the floorboards creak.\nBecause panic looks too much like leaving.\nand they never learned to carry\nanything heavier\nthan themselves.",
+      "visual_keywords": [
+        "winter coat",
+        "empty hallway",
+        "dim lighting",
+        "dust motes"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:46:56.847036+00:00",
+      "fingerprint": "81f5230a81270f92"
+    },
+    {
+      "id": 810,
+      "style": "emotional",
+      "topic": "The Quiet Power Of Letting Go",
+      "script": "People don't fall out of love all at once.\nIt happens in fractions.\nLike folding a sweater you will never wear again\nand tucking it deep into the back\nof an unfamiliar drawer.\nYou stop buying the brand of coffee they liked.\nYou catch yourself humming a melody\nyou swore you forgot.\nLetting go isn't a battlefield.\nIt's an empty parking lot at dawn.\nAnd sometimes\nthe bravest thing you can do\nis simply drop the weight.\nLet them go.",
+      "visual_keywords": [
+        "empty parking lot",
+        "folded sweater",
+        "dawn mist",
+        "distant road"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-27T09:47:01.884409+00:00",
+      "fingerprint": "a62735802eab2e1f"
+    },
+    {
+      "id": 811,
+      "style": "emotional",
+      "topic": "Why You Don't Beg To Be Loved",
+      "script": "People do not unlearn you in a day.\nThey fold your sweaters away.\nThey empty the top drawer.\nand pretend you were never cold.\nIt takes a quiet kind of pride\nto pack your bags in the dark\nand walk out the front.\nwithout asking them to look up.\nYou never beg a closed heart to open.\nBecause the warmth you have to ask for\nis only ever a loan.\nlet them go.",
+      "visual_keywords": [
+        "empty drawer",
+        "winter coat",
+        "dark hallway",
+        "distant road"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-27T09:47:06.130794+00:00",
+      "fingerprint": "ef0645c79db736e0"
+    },
+    {
+      "id": 812,
+      "style": "emotional",
+      "topic": "The Strength In Walking Away",
+      "script": "Midnight. The mug sits half-full on the counter.\nand you realize\nyou have been warming the same water\nfor three hours.\nnot because you were busy.\njust because every time you picked it up\nyou remembered\nhow long it took you to set it down.\nThe heaviest part of leaving\nisn't closing the heavy gate.\nit is watching your own hands\nstop trembling.\nLet them wonder where you went.",
+      "visual_keywords": [
+        "kitchen counter midnight",
+        "steaming mug",
+        "empty hallway",
+        "rainy window"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:47:40.213633+00:00",
+      "fingerprint": "460da0179be81987"
+    },
+    {
+      "id": 813,
+      "style": "emotional",
+      "topic": "When People Show You Who They Are",
+      "script": "People don't leave you all at once.\nthe coat still hangs by the door\nwaiting for someone who isn't coming back\nyou still clear a path for them\nwhen the room gets crowded\nand then you remember\nthe way they looked right through you\nnot with anger\njust with empty eyes\nSome masks slip so slowly\nyou mistake the coldness for peace.\nLet them go.",
+      "visual_keywords": [
+        "empty coat hook",
+        "crowded room blur",
+        "window rain drops",
+        "solitary winter street"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:47:41.483312+00:00",
+      "fingerprint": "c8bb0a51032c2ab0"
+    },
+    {
+      "id": 814,
+      "style": "nostalgic",
+      "topic": "The Quiet Power Of Letting Go",
+      "script": "Some coats never leave the hook.\nThey wait\nfor weather\nthat already passed.\nYou carry that weight\nup every stair.\nEven when your arms are empty.\nIt is strange\nhow forgiving the body is\nof what it has to drop.\nTo unclench\nis not to lose.\nIt is simply\nletting the wind have its turn.",
+      "visual_keywords": [
+        "empty coat hook in warm afternoon light",
+        "dust motes floating in a quiet room",
+        "open window with sheer curtain moving",
+        "relaxed hands resting on weathered wood"
+      ],
+      "quality_score": 7.4,
+      "generated_at": "2026-12-27T09:47:52.684418+00:00",
+      "fingerprint": "f8d20957e7c59734"
+    },
+    {
+      "id": 815,
+      "style": "love",
+      "topic": "When Grief Becomes a Teacher",
+      "script": "Their side of the coat rack stays empty.\nand you still catch yourself buying their favorite fruit.\nleaving one orange on the counter to soften.\ngrief isn't just a sudden wave.\nsometimes it's just learning how to measure flour for one.\nand realizing the recipe didn't change.\njust the hands holding the spoon.\nslowly, the heavy air thins out.\nteaching you how to breathe around the absence.\nuntil the silence stops feeling like an echo.\nand starts sounding like your own voice again.",
+      "visual_keywords": [
+        "empty coat hook",
+        "single orange on counter",
+        "soft morning window light",
+        "warm wooden kitchen"
+      ],
+      "quality_score": 9,
+      "generated_at": "2026-12-27T09:48:00.355401+00:00",
+      "fingerprint": "e7a727ea006099c7"
+    },
+    {
+      "id": 816,
+      "style": "love",
+      "topic": "The Love That Was Only Convenient",
+      "script": "You're pouring yesterday's coffee down the drain again.\nnot because you're thirsty\njust because holding a warm cup\nmakes you forget the hands aren't there.\nThey only called when the rain started.\nand stayed until the sky cleared up.\nSome people don't want the storm with you.\nthey just want a dry roof over their head.\nso you became the shelter.\nand they became the weather that left.\nas soon as it stopped.",
+      "visual_keywords": [
+        "kitchen sink",
+        "draining coffee",
+        "morning light",
+        "empty room"
+      ],
+      "quality_score": 7.5,
+      "generated_at": "2026-12-27T09:48:22.639443+00:00",
+      "fingerprint": "6dfa1999db34af1d"
+    },
+    {
+      "id": 817,
+      "style": "poetic",
+      "topic": "When People Show You Who They Are",
+      "script": "Paint drips slow down the glass.\nand the colors change under the gray.\nWe spend years washing the pigment off.\nwishing the canvas was blank.\nforgetting.\nthe strokes were permanent.\nPeople reveal the exact brush they carry.\nin how they leave a room.\nSome splash mud.\nOthers pull a clean blade.\nStop handing them the fresh canvas.",
+      "visual_keywords": [
+        "rain smeared window",
+        "unfinished canvas",
+        "gray palette",
+        "empty studio"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:48:51.685172+00:00",
+      "fingerprint": "17a08b2ed64b583d"
+    },
+    {
+      "id": 818,
+      "style": "emotional",
+      "topic": "What You Owe Yourself",
+      "script": "You keep apologizing for taking up space.\nshrinking until you fit inside their margins.\nand you call it being easygoing.\nbut your bones ache from the bending.\nYou built a home in everyone else's chest.\nwhile yours stood empty.\nwaiting for an invitation back inside.\nDrop the heavy bags at the door.\nYou owe your future self\nthe grace you hand out for free.",
+      "visual_keywords": [
+        "rain smeared train window",
+        "empty coffee cup rim",
+        "faded vintage coat on hook",
+        "soft amber desk lamp"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:49:08.174385+00:00",
+      "fingerprint": "cbe17fc7fcc0c405"
+    },
+    {
+      "id": 819,
+      "style": "emotional",
+      "topic": "The Cost Of Always Being Available",
+      "script": "You keep your notifications on for everyone.\nEven at midnight.\nEven when your own chest feels hollow.\nand your shoulders carry weight\nthat was never yours to hold.\nYou answer every call before it rings twice.\njust so nobody ever has to feel\nthe quiet ache of waiting.\nand then you wonder why\nyou are so impossibly tired.\nSome people don't respect your heart.\nthey only borrow your open door\nuntil they find somewhere better to stay.",
+      "visual_keywords": [
+        "midnight phone glow",
+        "empty kitchen",
+        "rain on window",
+        "fading streetlamp"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:49:31.930300+00:00",
+      "fingerprint": "38ed89ad8324bdcc"
+    },
+    {
+      "id": 820,
+      "style": "nostalgic",
+      "topic": "Why Closure Never Comes",
+      "script": "The envelope stayed sealed\nfor months.\n\nSitting\nat the bottom\nof a drawer\nyou never open anymore.\n\nYou almost tore the flap\nso many times\njust to find\nwhat ending looked like.\n\nInstead\nyou learned to live\nwith the folded corner\nof something\nthat never got to speak.",
+      "visual_keywords": [
+        "sealed envelope",
+        "wooden drawer",
+        "dusty light",
+        "folded paper"
+      ],
+      "quality_score": 9,
+      "generated_at": "2026-12-27T09:49:33.910157+00:00",
+      "fingerprint": "d68b992d3181d98b"
+    },
+    {
+      "id": 821,
+      "style": "love",
+      "topic": "Learning to Trust the Journey",
+      "script": "I still trace the map\nof every wrong turn\nand wonder if the fog\nwas just practice.\nWe spend so many years\nfighting the detours\nas if the destination\nwas running away.\nQuietlyy,\nlet your feet lose the map.\nSome paths only show themselves\nafter you are already lost\nand exactly where you belong.",
+      "visual_keywords": [
+        "foggy morning window",
+        "dust particles in warm slant",
+        "open old map",
+        "footprints in dew grass"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:49:37.718753+00:00",
+      "fingerprint": "031bf41c2edb6855"
+    },
+    {
+      "id": 822,
+      "style": "poetic",
+      "topic": "The Quiet Power Of Letting Go",
+      "script": "Untying knots takes patience.\nYou pull too hard\nand the fibers tighten\ninto something permanent.\nSo you loosen your grip.\nLet the slack pool around your fingers.\nDrop the weight completely.\nIt feels weightless\nat first.\nThen the space remains.\nAnd you realize\ncarrying nothing\nwas the hardest part of all.",
+      "visual_keywords": [
+        "unfurling ribbon",
+        "dust motes",
+        "ocean horizon",
+        "open palm"
+      ],
+      "quality_score": 7,
+      "generated_at": "2026-12-27T09:50:06.386158+00:00",
+      "fingerprint": "e2aa0e1bab0c79a6"
+    },
+    {
+      "id": 823,
+      "style": "emotional",
+      "topic": "The Cost Of Always Being Available",
+      "script": "3am. The phone screen blinks awake.\nand your thumb moves before your mind catches up.\nalways answering.\nalways pulling someone else out of the dark.\nwhile you sit in your own.\nthe battery drains down to zero.\nnot because it failed.\nbut because it gave everything to a room that forgot to turn on the heat.\nSome people only notice the fire\nwhen it keeps them warm.\nand let it turn to ash\nonce they walk away.",
+      "visual_keywords": [
+        "glowing phone screen in dark bedroom",
+        "cold empty room at night",
+        "fading embers in a fireplace",
+        "solitary hand holding phone"
+      ],
+      "quality_score": 8,
+      "generated_at": "2026-12-27T09:50:12.471998+00:00",
+      "fingerprint": "7ca40a9b15e133c6"
     }
   ]
 }
