@@ -1,19 +1,5 @@
 [
   {
-    "topic": "When You Stop Chasing People",
-    "style": "lesson",
-    "script": "Effort is not a finite currency.\nYet we hand it to people who charge interest.\nThere is a precise morning you stop double-texting.\nYou put down the burden of carrying two halves.\nNobody applauds when you quit chasing.\nThey just notice how heavy you were before.\nAvailability is often mistaken for devotion.\nSome people only reach out when the queue is empty.\nYou stop auditioning for roles in lives that locked the casting door.\nDignity looks a lot like walking away while they are still talking.\nSilence is the only boundary that requires no translation.",
-    "hash": "ad01c88909f830a669fe4af45bfd4c48",
-    "metaphors": [
-      "silence",
-      "door",
-      "text"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "When Grief Becomes a Teacher",
     "style": "wisdom",
     "script": "Kahlil Gibran wrote\nthat the oak tree\nmust break the earth\nbefore it can stand tall.\nyou spent months\nwatering a grave\nwondering why nothing bloomed.\nthen you realized\nthe soil had to turn\nto teach you\nhow deep your roots\nalready go.",
@@ -782,6 +768,21 @@
     ],
     "themes": [
       "grief_loss"
+    ]
+  },
+  {
+    "topic": "The People Who Leave When You Need Them Most",
+    "style": "lesson",
+    "script": "Emergency reveals the exact measure of a person.\nSome people are fair-weather architects.\nThey build worlds with you when the sky is clear.\nThen they vanish the moment the ceiling caves in.\nYou spent years being their roof.\nOnly to stand alone in the downpour.\nAn empty chair teaches you more than a crowded room.\nLoyalty is not tested in comfort.\nIt is proven in catastrophe.\nSome people only know how to love you when you are easy to carry.",
+    "hash": "4335266f4b2d93597048270538d62fdf",
+    "metaphors": [
+      "tea",
+      "ceiling",
+      "chair"
+    ],
+    "themes": [
+      "loneliness",
+      "love"
     ]
   }
 ]
