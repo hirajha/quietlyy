@@ -13,7 +13,7 @@
   },
   "script": {
     "result": "ok",
-    "detail": "Finding Peace Within Yourself"
+    "detail": "Why the Wound Is the Gift"
   },
   "audio": {
     "result": "ok",
@@ -48,11 +48,11 @@
     "detail": ""
   },
   "instagram": {
-    "result": "ok",
-    "detail": "18426971047157548"
+    "result": "fail",
+    "detail": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v27.0/18115533809305932 | API response: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   "youtube": {
     "result": "ok",
-    "detail": "https://www.youtube.com/shorts/qvclfRSfFCo"
+    "detail": "https://www.youtube.com/shorts/oqUCn8MGVSE"
   }
 }

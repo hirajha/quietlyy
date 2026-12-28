@@ -1,21 +1,5 @@
 [
   {
-    "topic": "The Moment You Stopped Hoping",
-    "style": "emotional",
-    "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
-    "hash": "65b8e0c9d2250d4aa60aa51ff4bb2d23",
-    "metaphors": [
-      "phone",
-      "ceiling",
-      "door",
-      "ring",
-      "star"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "When You Finally Stopped Settling",
     "style": "lesson",
     "script": "Tolerance looks a lot like patience until you wake up.\n\nYou spent years paying a high tax just to keep the peace.\n\nBeing easy to deal with made you easy to overlook.\n\nEvery time you swallowed your anger, you fed someone else's comfort.\n\nAffection was never supposed to be an endurance test.\n\nAt some point, you stopped negotiating for crumbs.\n\nStandards are not a punishment for others.\n\nThey are a boundary for yourself.\n\nYou cannot build a solid life on shaky compromises.\n\nPeace is what happens when you finally stop lowering the bar.",
@@ -781,5 +765,18 @@
       "tea"
     ],
     "themes": []
+  },
+  {
+    "topic": "Why the Wound Is the Gift",
+    "style": "wisdom",
+    "script": "Rumi wrote\nthat the wound\nis the place\nwhere the light enters you.\n[pause]\nI never understood it\nwhile the skin was still split.\n[pause]\nIt just hurt.\n[pause]\nNow I see\nthe beams falling right through\nthe breaks.",
+    "hash": "85af6cb1609402327b59590f37ab7e75",
+    "metaphors": [
+      "light"
+    ],
+    "themes": [
+      "heartbreak",
+      "silence"
+    ]
   }
 ]
