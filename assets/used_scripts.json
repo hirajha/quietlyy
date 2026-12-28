@@ -1,16 +1,5 @@
 [
   {
-    "topic": "When You Finally Stopped Settling",
-    "style": "lesson",
-    "script": "Tolerance looks a lot like patience until you wake up.\n\nYou spent years paying a high tax just to keep the peace.\n\nBeing easy to deal with made you easy to overlook.\n\nEvery time you swallowed your anger, you fed someone else's comfort.\n\nAffection was never supposed to be an endurance test.\n\nAt some point, you stopped negotiating for crumbs.\n\nStandards are not a punishment for others.\n\nThey are a boundary for yourself.\n\nYou cannot build a solid life on shaky compromises.\n\nPeace is what happens when you finally stop lowering the bar.",
-    "hash": "d777c5682da8772049f04f4d8a4ec45a",
-    "metaphors": [
-      "ring",
-      "wall"
-    ],
-    "themes": []
-  },
-  {
     "topic": "The Friends Who Only Stayed For The Good Days",
     "style": "lesson",
     "script": "Sunlight brings out the easiest versions of people.\nThey are wonderful when the calendar is clear.\nThey love the laughter at the crowded table.\nThey applaud your victories from a safe distance.\nThen the weather changes.\nThe calendar gets heavy.\nThe room goes dark.\nAnd you look around to find an empty bench.\nYou learn who loves the weather, not you.",
@@ -777,6 +766,19 @@
     "themes": [
       "heartbreak",
       "silence"
+    ]
+  },
+  {
+    "topic": "What Healing Actually Looks Like",
+    "style": "lesson",
+    "script": "Forgiveness is rarely a cinematic moment.\nIt is usually just waking up and forgetting to be angry.\nNobody applauds you for letting go quietly.\nMost people mistake your calm for indifference.\nThey forget the battles you fought in the dark.\nYou do not owe anyone a performance of your recovery.\nRebuilding takes longer than destroying.\nSometimes the hardest part is simply allowing yourself to be okay.",
+    "hash": "9123c9761f7d8e443f6e303d1f7f3aa7",
+    "metaphors": [
+      "dark"
+    ],
+    "themes": [
+      "silence",
+      "moving_on"
     ]
   }
 ]
