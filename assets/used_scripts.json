@@ -1,22 +1,5 @@
 [
   {
-    "topic": "The Friends Who Only Stayed For The Good Days",
-    "style": "lesson",
-    "script": "Sunlight brings out the easiest versions of people.\nThey are wonderful when the calendar is clear.\nThey love the laughter at the crowded table.\nThey applaud your victories from a safe distance.\nThen the weather changes.\nThe calendar gets heavy.\nThe room goes dark.\nAnd you look around to find an empty bench.\nYou learn who loves the weather, not you.",
-    "hash": "ef2a34b2b9fe4e0f41f92b6d084e601b",
-    "metaphors": [
-      "table",
-      "sun",
-      "ring",
-      "light",
-      "dark"
-    ],
-    "themes": [
-      "love",
-      "friendship_loss"
-    ]
-  },
-  {
     "topic": "What Pain Quietly Teaches You",
     "style": "lesson",
     "script": "Survival changes what you tolerate.\nYou stop explaining yourself to strangers.\nYou realize closure is something you give yourself.\nNot everyone deserves a front-row seat to your recovery.\nSome apologies are just fear dressed up as regret.\nBeing misunderstood is the price of protecting your peace.\nYou learn to survive the worst by becoming your own rescue.\nEventually, you stop waiting for an apology that is never coming.\nThe people who watched you drown rarely clap when you swim.",
@@ -780,5 +763,16 @@
       "silence",
       "moving_on"
     ]
+  },
+  {
+    "topic": "Why Suffering Transforms Us",
+    "style": "wisdom",
+    "script": "Kahlil Gibran wrote\nthat the anvil\nbends not\nunder the strike\nbut learns\nthe blade.\nsome mornings\nthe frost stays on the glass\nlong after sunrise.\nyou mistake the hardening\nfor becoming cold.\nit is only\nlearning how to hold.\nyou are not breaking.\nyou are being forged.",
+    "hash": "b194cb7bc6efdb7f23a63e3894ca772f",
+    "metaphors": [
+      "sun",
+      "glass"
+    ],
+    "themes": []
   }
 ]
