@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Falling For Someone Who Does Not Know",
-    "style": "emotional",
-    "script": "The porch light stays on all night.\njust for you,\nthough you\u2019ll never walk up the steps.\nI trace your name\nin the condensation on my window,\nbut the glass forgets by morning.\nSome nights,\nI swear I hear your laugh\nin the static between radio stations.\nThe universe keeps sending signals,\nand I keep pretending not to notice.\nThis is how ghosts are made.\nquietly.",
-    "hash": "2a00b5f7f9870384537351970c926728",
-    "metaphors": [
-      "window",
-      "glass",
-      "wind",
-      "radio",
-      "porch",
-      "light"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "When You Stop Chasing People",
     "style": "lesson",
     "script": "People do not leave you all at once.\nThey slip away in the gaps between your questions.\nYou notice the shrinking answers first.\nThen you notice your own persistence.\nChasing someone is a full-time job that pays in exhaustion.\nYou carry the weight of a conversation meant for two.\nAt some point, your hands just get tired.\nYou drop the rope.\nYou wait for them to pull.\nIt is terrifying to see who stays when you stop running.",
@@ -784,6 +767,18 @@
     ],
     "themes": [
       "silence"
+    ]
+  },
+  {
+    "topic": "Why You Stopped Explaining Yourself",
+    "style": "lesson",
+    "script": "Exhaustion is usually just translation debt.\nExplaining yourself to people committed to misunderstanding you takes a toll.\nThey do not want the truth.\nThey want a version of you they can manage.\nEvery paragraph you type is an admission fee to their reality.\nStop paying.\nLet them misunderstand.\nPeace always costs your need to be right.",
+    "hash": "337cbf6de7f4362db84ad823af0f96dd",
+    "metaphors": [
+      "sun"
+    ],
+    "themes": [
+      "grief_loss"
     ]
   }
 ]
