@@ -1,17 +1,5 @@
 [
   {
-    "topic": "What Pain Quietly Teaches You",
-    "style": "lesson",
-    "script": "Survival changes what you tolerate.\nYou stop explaining yourself to strangers.\nYou realize closure is something you give yourself.\nNot everyone deserves a front-row seat to your recovery.\nSome apologies are just fear dressed up as regret.\nBeing misunderstood is the price of protecting your peace.\nYou learn to survive the worst by becoming your own rescue.\nEventually, you stop waiting for an apology that is never coming.\nThe people who watched you drown rarely clap when you swim.",
-    "hash": "84406c50c8e226583c08c25258a19fdc",
-    "metaphors": [
-      "sun"
-    ],
-    "themes": [
-      "self_worth"
-    ]
-  },
-  {
     "topic": "What Healing Actually Looks Like",
     "style": "lesson",
     "script": "Healing is not a peaceful room.\nIt is a demolition.\nYou have to tear down the entire structure.\nYou spent years building your own cage.\nForgiveness is not for them.\nIt is the weapon you use to drop the weight.\nYou keep waiting for an apology that never comes.\nClosure is something you have to manufacture yourself.\nYou survived the worst day already.\nNothing else can break you the same way.",
@@ -774,5 +762,21 @@
       "glass"
     ],
     "themes": []
+  },
+  {
+    "topic": "The Moment You Stopped Hoping",
+    "style": "emotional",
+    "script": "You\u2019re staring at the ceiling again.\nThe cracks don\u2019t spell anything anymore,\njust lines you\u2019ve memorized.\nSomewhere,\na clock ticks,\nbut it\u2019s not counting down to anything.\nThe hands that once reached,\nnow rest,\nweightless,\nlike balloons untied.\nYou don\u2019t flinch when the phone buzzes,\nnot even a blink.\nThe moment hope left,\nit didn\u2019t slam the door,\njust clicked the latch.\nand you let it go.",
+    "hash": "65b8e0c9d2250d4aa60aa51ff4bb2d23",
+    "metaphors": [
+      "ceiling",
+      "door",
+      "phone",
+      "ring",
+      "star"
+    ],
+    "themes": [
+      "loneliness"
+    ]
   }
 ]
