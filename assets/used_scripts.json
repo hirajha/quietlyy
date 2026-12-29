@@ -1,15 +1,5 @@
 [
   {
-    "topic": "What Healing Actually Looks Like",
-    "style": "lesson",
-    "script": "Healing is not a peaceful room.\nIt is a demolition.\nYou have to tear down the entire structure.\nYou spent years building your own cage.\nForgiveness is not for them.\nIt is the weapon you use to drop the weight.\nYou keep waiting for an apology that never comes.\nClosure is something you have to manufacture yourself.\nYou survived the worst day already.\nNothing else can break you the same way.",
-    "hash": "56db569138c7c7c54b89fe9f30fe79b0",
-    "metaphors": [
-      "tea"
-    ],
-    "themes": []
-  },
-  {
     "topic": "Falling For Someone Who Does Not Know",
     "style": "emotional",
     "script": "The porch light stays on all night.\njust for you,\nthough you\u2019ll never walk up the steps.\nI trace your name\nin the condensation on my window,\nbut the glass forgets by morning.\nSome nights,\nI swear I hear your laugh\nin the static between radio stations.\nThe universe keeps sending signals,\nand I keep pretending not to notice.\nThis is how ghosts are made.\nquietly.",
@@ -777,6 +767,23 @@
     ],
     "themes": [
       "loneliness"
+    ]
+  },
+  {
+    "topic": "Falling For Someone Who Does Not Know",
+    "style": "emotional",
+    "script": "The porch light stays on all night.\njust for you,\nthough you\u2019ll never walk up the steps.\nI trace your name\nin the condensation on my window,\nbut the glass forgets by morning.\nSome nights,\nI swear I hear your laugh\nin the static between radio stations.\nThe universe keeps sending signals,\nand I keep pretending not to notice.\nThis is how ghosts are made.\nquietly.",
+    "hash": "2a00b5f7f9870384537351970c926728",
+    "metaphors": [
+      "light",
+      "porch",
+      "glass",
+      "window",
+      "wind",
+      "radio"
+    ],
+    "themes": [
+      "silence"
     ]
   }
 ]
