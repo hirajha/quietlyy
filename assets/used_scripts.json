@@ -1,17 +1,5 @@
 [
   {
-    "topic": "When People Show You Who They Are",
-    "style": "lesson",
-    "script": "Most apologies are just a bid to clear a conscience.\nThey want absolution without the accountability.\nWe accept the bare minimum because we are tired of fighting for the rest.\nYou excuse bad behavior because you remember their potential.\nPotential is just a fiction you keep writing for them.\nPeople reveal their character when the stakes cost them something.\nPay attention to who vanishes when the benefit disappears.\nYou cannot negotiate someone into treating you right.\nAcceptance means looking at who they are instead of who you hoped they would become.\nLoyalty is not a reward for history.",
-    "hash": "95aca7deb7cbcd001a632da8b1e25c51",
-    "metaphors": [
-      "tea"
-    ],
-    "themes": [
-      "nostalgia"
-    ]
-  },
-  {
     "topic": "Being Too Kind In A Cruel World",
     "style": "lesson",
     "script": "Generosity is often mistaken for an inventory of weakness.\nWe hand out pieces of ourselves like spare change.\nExpecting the world to understand the cost.\nInstead, it learns the exact weight of what you will carry.\nYou keep the door open for people who tracked mud across your floor.\nBecause you remember what it felt like to be left outside.\nBeing soft in a loud room is an expensive habit.\nEventually, you run out of currency.\nMercy without boundaries is just a slow way to bleed out.",
@@ -784,6 +772,20 @@
     ],
     "themes": [
       "silence"
+    ]
+  },
+  {
+    "topic": "The People Who Leave When You Need Them Most",
+    "style": "lesson",
+    "script": "You don't miss them. You miss who you were.\nBefore the calendar emptied.\nBefore the room went cold.\nSome people only stay while the weather is warm.\nThe moment the temperature drops, they vanish.\nThey didn't abandon you.\nThey just exposed themselves.\nEmergency rooms don't keep fair-weather friends.\nHard times are a brutal filter.\nYou cannot edit someone into loyalty.\nLoyalty is just an instinct they either have, or they don't.\nWhen the storm hits, keep your hands off the door handles.\nLet the fake ones blow away.",
+    "hash": "88685647890dd30aece0d0d2a6045c01",
+    "metaphors": [
+      "storm",
+      "door"
+    ],
+    "themes": [
+      "friendship_loss",
+      "grief_loss"
     ]
   }
 ]
