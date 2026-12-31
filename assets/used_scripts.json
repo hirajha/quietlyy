@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Being Too Kind In A Cruel World",
-    "style": "lesson",
-    "script": "Generosity is often mistaken for an inventory of weakness.\nWe hand out pieces of ourselves like spare change.\nExpecting the world to understand the cost.\nInstead, it learns the exact weight of what you will carry.\nYou keep the door open for people who tracked mud across your floor.\nBecause you remember what it felt like to be left outside.\nBeing soft in a loud room is an expensive habit.\nEventually, you run out of currency.\nMercy without boundaries is just a slow way to bleed out.",
-    "hash": "045098ab937fab9efd5c3521543ac04f",
-    "metaphors": [
-      "door",
-      "tea"
-    ],
-    "themes": [
-      "nostalgia",
-      "loneliness"
-    ]
-  },
-  {
     "topic": "The Person Behind My Smile",
     "style": "emotional",
     "script": "How do you tell someone\nabout the weight\nthat lives behind your teeth,\nnot sadness,\njust the quiet hum\nof a radio tuned to static,\nSome days it\u2019s louder,\nothers it fades\nbut the dial never moves,\nThe smile isn\u2019t a lie,\njust the volume turned down,\nso the world can hear\nthe song I pretend to sing.",
@@ -787,5 +773,13 @@
       "friendship_loss",
       "grief_loss"
     ]
+  },
+  {
+    "topic": "Loving Someone Who Wouldn't Stay",
+    "style": "lesson",
+    "script": "Attachment is not the same thing as devotion.\n\nPeople will hold your hand while packing their bags.\n\nYou cannot build a future with someone who is only passing through.\n\nAffection does not equal willingness to stay.\n\nSome partners treat you like a waiting room.\n\nThey want the shelter without paying the rent.\n\nWaiting for them to change is a full-time job.\n\nLoyalty given to the wrong person is just slow self-destruction.\n\nStop mistaking temporary presence for permanent choice.",
+    "hash": "534cb7ba109949c158a110a6dc832796",
+    "metaphors": [],
+    "themes": []
   }
 ]
