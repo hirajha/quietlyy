@@ -1,23 +1,5 @@
 [
   {
-    "file": "fbe24c38_0.png",
-    "topic": "When You Love Someone Who Is Leaving",
-    "panel": 0,
-    "source": "fresh",
-    "timestamp": 1788039134,
-    "uses": 2,
-    "last_used": 1793389818
-  },
-  {
-    "file": "2a419527_1.png",
-    "topic": "When You Love Someone Who Is Leaving",
-    "panel": 1,
-    "source": "fresh",
-    "timestamp": 1788039178,
-    "uses": 2,
-    "last_used": 1793389818
-  },
-  {
     "file": "711576bb_0.png",
     "topic": "The Quiet Exit",
     "panel": 0,
@@ -2894,8 +2876,8 @@
     "panel": 0,
     "source": "fresh",
     "timestamp": 1794955815,
-    "uses": 1,
-    "last_used": 1794965462
+    "uses": 2,
+    "last_used": 1798749572
   },
   {
     "file": "655e51ed_0.png",
@@ -4486,13 +4468,31 @@
     "topic": "The Lesson In Every Goodbye",
     "panel": 0,
     "source": "fresh",
-    "timestamp": 1798729872
+    "timestamp": 1798729872,
+    "uses": 1,
+    "last_used": 1798749572
   },
   {
     "file": "af67cd0c_1.png",
     "topic": "The Lesson In Every Goodbye",
     "panel": 1,
     "source": "fresh",
-    "timestamp": 1798729887
+    "timestamp": 1798729887,
+    "uses": 1,
+    "last_used": 1798749572
+  },
+  {
+    "file": "380d6576_0.png",
+    "topic": "When You Finally Stopped Settling",
+    "panel": 0,
+    "source": "fresh",
+    "timestamp": 1798749574
+  },
+  {
+    "file": "6ed6b40d_1.png",
+    "topic": "When You Finally Stopped Settling",
+    "panel": 1,
+    "source": "fresh",
+    "timestamp": 1798749579
   }
 ]

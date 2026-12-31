@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Silent Suffering Nobody Sees",
-    "style": "emotional",
-    "script": "4:17 a.m. The fridge hums alone.\nIt\u2019s not hunger,\njust the sound of something breathing.\nThe bruises on your ribs\nare pressed into the mattress,\nnot from fists,\nfrom carrying what you can\u2019t name.\nSome nights,\nthe weight doesn\u2019t even wake you.\nIt just sits,\na guest who never leaves,\nand you learn to sleep through the ache.\nThe house won\u2019t tell.",
-    "hash": "1e7beeb950401054760699c316db93c0",
-    "metaphors": [],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "Friends Who Only Call When They Need You",
     "style": "emotional",
     "script": "Friday night. The fridge hums low.\nYour name lights up the screen,\nnot with hello,\njust a question mark,\nsoft as a door left ajar.\nThe hands that once passed you a drink\nnow only pass you the weight,\nthe same old script,\nthe same old need.\nI answer,\nnot out of kindness,\nbut the ghost of a habit.\nLet them go.",
@@ -780,6 +770,16 @@
     "themes": [
       "grief_loss",
       "silence",
+      "self_worth"
+    ]
+  },
+  {
+    "topic": "When You Finally Stopped Settling",
+    "style": "lesson",
+    "script": "When did you learn to accept bare minimum effort as a prize?\n\nYou traded your standards for safety.\n\nThen you called it being reasonable.\n\nPeace is never found inside a compromise that diminishes your worth.\n\nPeople do not change because you stayed longer.\n\nThey just learn how much you are willing to endure.\n\nStop paying the high cost of keeping someone who treats you like an option.\n\nReal power is walking away the moment your value is questioned.",
+    "hash": "f4d8171340897268d63cb88df70ad3ac",
+    "metaphors": [],
+    "themes": [
       "self_worth"
     ]
   }
