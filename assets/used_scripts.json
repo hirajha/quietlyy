@@ -1,18 +1,5 @@
 [
   {
-    "topic": "The Person Behind My Smile",
-    "style": "emotional",
-    "script": "How do you tell someone\nabout the weight\nthat lives behind your teeth,\nnot sadness,\njust the quiet hum\nof a radio tuned to static,\nSome days it\u2019s louder,\nothers it fades\nbut the dial never moves,\nThe smile isn\u2019t a lie,\njust the volume turned down,\nso the world can hear\nthe song I pretend to sing.",
-    "hash": "a1484fb15ac66345b89e7f6b30179a6e",
-    "metaphors": [
-      "song",
-      "radio"
-    ],
-    "themes": [
-      "silence"
-    ]
-  },
-  {
     "topic": "Silent Suffering Nobody Sees",
     "style": "emotional",
     "script": "4:17 a.m. The fridge hums alone.\nIt\u2019s not hunger,\njust the sound of something breathing.\nThe bruises on your ribs\nare pressed into the mattress,\nnot from fists,\nfrom carrying what you can\u2019t name.\nSome nights,\nthe weight doesn\u2019t even wake you.\nIt just sits,\na guest who never leaves,\nand you learn to sleep through the ache.\nThe house won\u2019t tell.",
@@ -781,5 +768,19 @@
     "hash": "534cb7ba109949c158a110a6dc832796",
     "metaphors": [],
     "themes": []
+  },
+  {
+    "topic": "The Lesson In Every Goodbye",
+    "style": "lesson",
+    "script": "Some departures deserve no ceremony.\nClosure is something you give yourself.\nWaiting for an apology is a waste of a Tuesday.\nNot every bridge needs to be rebuilt.\nSome people are lessons dressed up as losses.\nYou cannot miss what was never truly yours.\nClosure is just the exhaustion finally catching up.\nWalk away from anything that requires you to shrink.\nThe hardest exit always leads to the quietest peace.",
+    "hash": "6722b299b0763a4764178d144674f969",
+    "metaphors": [
+      "bridge"
+    ],
+    "themes": [
+      "grief_loss",
+      "silence",
+      "self_worth"
+    ]
   }
 ]
