@@ -1,18 +1,5 @@
 [
   {
-    "topic": "Friends Who Only Call When They Need You",
-    "style": "emotional",
-    "script": "Friday night. The fridge hums low.\nYour name lights up the screen,\nnot with hello,\njust a question mark,\nsoft as a door left ajar.\nThe hands that once passed you a drink\nnow only pass you the weight,\nthe same old script,\nthe same old need.\nI answer,\nnot out of kindness,\nbut the ghost of a habit.\nLet them go.",
-    "hash": "d9af484d279bc971c950895be7c0fcc3",
-    "metaphors": [
-      "door",
-      "light"
-    ],
-    "themes": [
-      "loneliness"
-    ]
-  },
-  {
     "topic": "Why You Stopped Waiting For An Apology",
     "style": "lesson",
     "script": "You do not miss them.\nNot really.\nYou just miss the version of you who believed their excuses.\nAn apology is just a delayed bill.\nWaiting for it means you are paying interest on a debt they never intended to settle.\nClosure is a myth invented by people who hate loose ends.\nYou do not need an explanation to walk away.\nYou just need to get tired of being the only one holding the weight.\nEventually, you stop checking your notifications.\nAnd that is the exact second you finally win.",
@@ -781,6 +768,16 @@
     "metaphors": [],
     "themes": [
       "self_worth"
+    ]
+  },
+  {
+    "topic": "The Love That Was Only Convenient",
+    "style": "lesson",
+    "script": "[Audio: Soft vinyl crackle and distant low rumble]\n\nYou were their whole world, until the world got convenient.\n\nAccessibility is not devotion.\n\nAvailability is not affection.\n\nThey only chose you when nobody else was in the room.\n\nConvenience is the cheapest disguise for counterfeit care.\n\nYou mistook their proximity for a permanent address.\n\nIt is a heavy thing to realize you were just an option they kept on standby.\n\nStop mistaking temporary utility for an everlasting bond.",
+    "hash": "ed56425717c633476e1ca78f8266c5e2",
+    "metaphors": [],
+    "themes": [
+      "being_used"
     ]
   }
 ]
