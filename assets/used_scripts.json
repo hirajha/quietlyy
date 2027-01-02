@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Why You Don't Beg To Be Loved",
-    "style": "lesson",
-    "script": "Respect is not something you beg for.\nThe moment you have to ask for it, it is gone.\nYou cannot negotiate your own worth into somebody else's schedule.\nAttention is cheap when you offer it to the wrong person.\nSome people only keep you around because you make it easy to stay.\nThey take your grace and call it weakness.\nThen they wonder why you stopped showing up.\nYou teach people how much you are willing to endure.\nStop paying a high price for low effort.\nNobody ever starved to death from lack of crumbs.",
-    "hash": "bbb33afc0eb2fc00abbacbfa69896314",
-    "metaphors": [
-      "star",
-      "tea"
-    ],
-    "themes": [
-      "grief_loss",
-      "self_worth"
-    ]
-  },
-  {
     "topic": "The Love That Was Only Convenient",
     "style": "lesson",
     "script": "Convenience is a terrible substitute for devotion.\n\nWe mistake availability for affection.\n\nYou keep making room for someone who only shows up when it costs them nothing.\n\nThey want the comfort of your warmth without the weather.\n\nThat is not a relationship.\n\nThat is an arrangement.\n\nYou were their weather-proof shelter until the storm passed.\n\nAnd the moment the sky cleared, they forgot the address.\n\nSome people only love you when loving you is convenient.",
@@ -779,6 +765,21 @@
     "themes": [
       "being_used",
       "growth"
+    ]
+  },
+  {
+    "topic": "What You Learned After Being Broken",
+    "style": "lesson",
+    "script": "You are not tired from doing too much.\n\nYou are exhausted from holding yourself together.\n\nNobody hands you a manual for surviving your own wreckage.\n\nYou just wake up different.\n\nSofter where you used to be sharp.\n\nCareful where you used to be brave.\n\nWhat broke you didn't teach you a lesson.\n\nIt taught you how heavy a secret can feel when it lives inside your chest.\n\nSurvival is just learning to carry your own ghost.",
+    "hash": "e89431a92c94ac1b164c2be1d6e5dc00",
+    "metaphors": [
+      "tea"
+    ],
+    "themes": [
+      "love",
+      "heartbreak",
+      "being_used",
+      "nostalgia"
     ]
   }
 ]
